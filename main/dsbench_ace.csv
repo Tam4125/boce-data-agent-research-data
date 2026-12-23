@@ -1,0 +1,467 @@
+phase,position,sample_id,status,correct,prediction,gold,input_tokens,output_tokens,reasoning_tokens,adaptation_s,memory_size,time
+train,1,90,ok,False,Equity Investment Amount for Scenario 10 not provided in output.,"{""answer"": ""16074 k""}",50340,21193,10286,114.233,9 bullets,2026-12-18T06:43:09+00:00
+train,2,214,ok,True,H,"{""answer"": ""H""}",14420,12853,9905,27.595,15 bullets,2026-12-18T06:44:27+00:00
+train,3,21,ok,True,d. A and B,"{""answer"": ""D""}",6958,2692,1967,15.968,16 bullets,2026-12-18T06:44:51+00:00
+train,4,0,ok,True,D,"{""answer"": ""D""}",24060,4880,3796,13.877,17 bullets,2026-12-18T06:45:28+00:00
+train,5,314,ok,True,a,"{""answer"": ""A""}",46104,8744,7102,22.626,18 bullets,2026-12-18T06:46:29+00:00
+train,6,138,ok,False,c. 6 flights,"{""answer"": ""B""}",22978,14072,9958,57.316,21 bullets,2026-12-18T06:48:03+00:00
+train,7,170,ok,True,a) 2.2m,"{""answer"": ""a""}",11944,9377,7319,30.268,24 bullets,2026-12-18T06:49:00+00:00
+train,8,136,ok,True,14,"{""answer"": ""14""}",21330,8142,4965,27.112,28 bullets,2026-12-18T06:49:55+00:00
+train,9,334,ok,False,c,"{""answer"": ""B""}",21365,5525,3771,32.068,31 bullets,2026-12-18T06:50:39+00:00
+train,10,225,ok,False,14975000000,"{""answer"": ""12765813502""}",43994,25630,15549,80.447,35 bullets,2026-12-18T06:53:13+00:00
+train,11,348,ok,True,a,"{""answer"": ""A""}",13247,1861,1364,9.887,36 bullets,2026-12-18T06:53:30+00:00
+train,12,16,ok,True,c,"{""answer"": ""C""}",13045,2140,1626,10.505,37 bullets,2026-12-18T06:53:50+00:00
+train,13,440,ok,True,IRR,"{""answer"": ""IRR""}",13102,2238,1788,9.462,38 bullets,2026-12-18T06:54:13+00:00
+train,14,166,ok,False,Unable to determine,"{""answer"": ""42""}",54593,20017,11390,66.541,41 bullets,2026-12-18T06:56:15+00:00
+train,15,146,ok,True,d,"{""answer"": ""D""}",38904,8449,5635,28.151,42 bullets,2026-12-18T06:57:10+00:00
+train,16,264,ok,True,f,"{""answer"": ""F""}",23840,3202,2259,12.386,43 bullets,2026-12-18T06:57:35+00:00
+train,17,9,ok,False,H,"{""answer"": ""A""}",56908,20883,11092,78.494,48 bullets,2026-12-18T06:59:40+00:00
+train,18,427,ok,True,LOG,"{""answer"": ""LOG""}",16100,2090,1571,13.085,49 bullets,2026-12-18T07:00:05+00:00
+train,19,117,ok,False,The output is truncated; the required values are not available.,"{""answer"": ""{'Q': 15, '# of words': 47, 'Xth word': 'HINTS', 'Highest Word': 'INFIX', 'Highest Score': 32}""}",43048,23653,19052,89.031,53 bullets,2026-12-18T07:02:40+00:00
+train,20,131,ok,False,"The analysis failed to produce a Check Sum due to a ValueError: cannot convert float NaN to integer, likely from a mismatch in team names.","{""answer"": ""98862""}",43293,15851,11723,77.143,56 bullets,2026-12-18T07:04:21+00:00
+train,21,57,ok,False,A,"{""answer"": ""G""}",37050,15435,12394,73.165,59 bullets,2026-12-18T07:06:01+00:00
+train,22,463,ok,True,b,"{""answer"": ""B""}",31912,6946,4178,22.731,61 bullets,2026-12-18T07:06:48+00:00
+train,23,163,ok,False,C,"{""answer"": ""D""}",50450,29085,24634,113.229,65 bullets,2026-12-18T07:09:36+00:00
+train,24,145,ok,True,c,"{""answer"": ""C""}",30410,15381,13330,28.223,68 bullets,2026-12-18T07:11:10+00:00
+train,25,71,ok,False,G,"{""answer"": ""E""}",87426,17635,10357,59.527,70 bullets,2026-12-18T07:12:54+00:00
+train,26,191,ok,False,"C. $191,464","{""answer"": ""F""}",77423,23351,9532,115.55,73 bullets,2026-12-18T07:15:08+00:00
+train,27,338,ok,False,b,"{""answer"": ""A""}",47332,9233,6887,40.618,75 bullets,2026-12-18T07:16:15+00:00
+train,28,200,ok,True,H,"{""answer"": ""H""}",46229,6092,4496,17.008,76 bullets,2026-12-18T07:17:03+00:00
+train,29,231,ok,False,C,"{""answer"": ""E""}",72595,19401,11894,65.17,77 bullets,2026-12-18T07:18:54+00:00
+train,30,441,ok,True,MIRR,"{""answer"": ""MIRR""}",25145,2777,2106,14.341,78 bullets,2026-12-18T07:19:17+00:00
+train,31,72,ok,False,E,"{""answer"": ""C""}",93246,22568,12640,81.092,81 bullets,2026-12-18T07:21:30+00:00
+train,32,291,ok,False,c,"{""answer"": ""F""}",47075,7482,5644,45.28,83 bullets,2026-12-18T07:22:27+00:00
+train,33,410,ok,True,GETPIVOTDATA,"{""answer"": ""GETPIVOTDATA""}",26253,2369,1931,11.021,84 bullets,2026-12-18T07:22:46+00:00
+train,34,277,ok,False,d,"{""answer"": ""B""}",62640,27165,19949,79.336,86 bullets,2026-12-18T07:25:14+00:00
+train,35,70,ok,False,DETLA,"{""answer"": ""EZTI""}",57000,11401,7288,51.33,91 bullets,2026-12-18T07:26:25+00:00
+train,36,396,ok,True,CONCATENATE,"{""answer"": ""CONCATENATE""}",28962,1898,1375,10.295,92 bullets,2026-12-18T07:26:46+00:00
+train,37,290,ok,False,c,"{""answer"": ""B""}",63455,13796,7682,41.115,94 bullets,2026-12-18T07:28:15+00:00
+train,38,79,ok,False,N/A,"{""answer"": ""30 Sep 2024""}",91226,10881,7780,49.07,96 bullets,2026-12-18T07:29:25+00:00
+train,39,389,ok,True,c. $6.15m,"{""answer"": ""C""}",36617,9719,7434,19.043,97 bullets,2026-12-18T07:30:19+00:00
+train,40,326,ok,True,c. 5,"{""answer"": ""C""}",33493,2171,1576,12.133,98 bullets,2026-12-18T07:30:42+00:00
+train,41,401,ok,False,SUBSTITUTE,"{""answer"": ""REPLACE""}",47462,3223,2275,21.694,99 bullets,2026-12-18T07:31:14+00:00
+train,42,110,ok,False,"Script failed with KeyError; cannot compute # of words, Xth word, highest scoring word, and highest score.","{""answer"": ""{'Q': 8, '# of words': 9, 'Xth word': 'CANERS', 'Highest Word': 'ARCSEC', 'Highest Score': 17}""}",62219,9339,6161,36.008,100 bullets,2026-12-18T07:32:21+00:00
+train,43,411,ok,True,HLOOKUP,"{""answer"": ""HLOOKUP""}",32153,1776,1299,8.606,101 bullets,2026-12-18T07:32:39+00:00
+train,44,316,ok,True,b. 13,"{""answer"": ""B""}",71265,7547,5958,19.262,102 bullets,2026-12-18T07:33:33+00:00
+train,45,88,ok,False,0,"{""answer"": ""42695 k""}",108455,20446,9436,57.615,105 bullets,2026-12-18T07:35:27+00:00
+train,46,47,ok,False,E,"{""answer"": ""C""}",85805,18119,12332,61.284,107 bullets,2026-12-18T07:37:11+00:00
+train,47,139,ok,False,b,"{""answer"": ""A""}",71050,17849,11169,74.245,109 bullets,2026-12-18T07:38:54+00:00
+train,48,280,ok,False,b,"{""answer"": ""D""}",68005,15674,10944,68.917,111 bullets,2026-12-18T07:40:23+00:00
+train,49,102,ok,False,Unable to compute due to execution error.,"{""answer"": ""$513,000""}",71104,21954,18098,77.777,113 bullets,2026-12-18T07:42:32+00:00
+train,50,349,ok,True,d,"{""answer"": ""D""}",36421,3665,2905,11.963,114 bullets,2026-12-18T07:43:04+00:00
+train,51,109,ok,False,7 / RECANTS / CANTERS / 9,"{""answer"": ""{'Q': 7, '# of words': 7, 'Xth word': 'RECANTS', 'Highest Word': 'CANTERS', 'Highest Score': 16}""}",70546,15463,10697,61.843,115 bullets,2026-12-18T07:44:43+00:00
+train,52,412,ok,True,INDEX,"{""answer"": ""INDEX""}",36274,1775,1275,8.024,116 bullets,2026-12-18T07:45:02+00:00
+train,53,156,ok,False,,"{""answer"": ""I""}",70330,71903,70310,200.042,120 bullets,2026-12-18T07:50:59+00:00
+train,54,346,ok,True,b,"{""answer"": ""B""}",38296,10742,9809,29.424,122 bullets,2026-12-18T07:52:08+00:00
+train,55,344,ok,False,d,"{""answer"": ""B""}",72540,19608,10048,77.904,124 bullets,2026-12-18T07:54:06+00:00
+train,56,377,ok,True,a,"{""answer"": ""A""}",39137,1571,1150,8.734,125 bullets,2026-12-18T07:54:25+00:00
+train,57,52,ok,True,F,"{""answer"": ""F""}",47669,7232,5175,31.268,126 bullets,2026-12-18T07:55:13+00:00
+train,58,123,ok,True,F,"{""answer"": ""F""}",49406,5643,4559,26.193,127 bullets,2026-12-18T07:55:53+00:00
+train,59,155,ok,False,c,"{""answer"": ""B""}",90475,21369,17335,97.474,129 bullets,2026-12-18T07:57:56+00:00
+train,60,342,ok,False,"b. $560,000","{""answer"": ""C""}",75910,23788,7012,93.531,131 bullets,2026-12-18T08:00:08+00:00
+train,61,270,ok,True,b,"{""answer"": ""B""}",53214,8240,5519,23.113,136 bullets,2026-12-18T08:01:02+00:00
+train,62,333,ok,True,a,"{""answer"": ""A""}",45647,3889,2782,21.186,137 bullets,2026-12-18T08:01:36+00:00
+train,63,408,ok,True,WORKDAY,"{""answer"": ""WORKDAY""}",42518,2185,1496,11.613,138 bullets,2026-12-18T08:01:59+00:00
+train,64,147,ok,False,b,"{""answer"": ""F""}",94006,17081,13256,58.968,140 bullets,2026-12-18T08:03:42+00:00
+train,65,69,ok,False,2,"{""answer"": ""4""}",83911,13226,8613,53.007,141 bullets,2026-12-18T08:05:08+00:00
+train,66,336,ok,False,b,"{""answer"": ""A""}",77208,9040,6515,49.885,142 bullets,2026-12-18T08:06:17+00:00
+train,67,458,ok,True,c,"{""answer"": ""C""}",54446,10096,8242,63.334,143 bullets,2026-12-18T08:07:47+00:00
+train,68,31,ok,True,c,"{""answer"": ""C""}",45119,2369,1680,17.456,144 bullets,2026-12-18T08:08:17+00:00
+train,69,164,ok,False,D,"{""answer"": ""C""}",95003,17441,11551,96.138,145 bullets,2026-12-18T08:10:40+00:00
+train,70,365,ok,True,d,"{""answer"": ""D""}",45777,2342,1611,15.976,146 bullets,2026-12-18T08:11:09+00:00
+train,71,448,ok,False,d,"{""answer"": ""C""}",85726,14401,11261,56.976,149 bullets,2026-12-18T08:13:11+00:00
+train,72,18,ok,True,c,"{""answer"": ""C""}",46920,2091,1676,15.311,150 bullets,2026-12-18T08:13:36+00:00
+train,73,228,ok,True,A,"{""answer"": ""A""}",62352,6499,5588,19.302,150 bullets,2026-12-18T08:14:34+00:00
+train,74,252,ok,True,c,"{""answer"": ""C""}",59257,19860,15895,66.338,153 bullets,2026-12-18T08:17:17+00:00
+train,75,201,ok,False,Execution error: pandas frequency 'M' no longer supported; use 'ME'.,"{""answer"": ""2,957""}",107074,15853,11189,91.815,156 bullets,2026-12-18T08:19:29+00:00
+train,76,259,ok,True,d,"{""answer"": ""D""}",61358,9520,7388,29.105,158 bullets,2026-12-18T08:20:38+00:00
+train,77,28,ok,True,c,"{""answer"": ""C""}",50595,2932,2418,19.228,159 bullets,2026-12-18T08:21:09+00:00
+train,78,442,ok,True,PRICE,"{""answer"": ""PRICE""}",50648,2258,1696,13.604,160 bullets,2026-12-18T08:21:33+00:00
+train,79,240,ok,False,A,"{""answer"": ""B""}",122869,15365,10079,85.962,164 bullets,2026-12-18T08:23:34+00:00
+train,80,423,ok,True,FACT,"{""answer"": ""FACT""}",52050,1192,757,8.912,165 bullets,2026-12-18T08:23:51+00:00
+train,81,38,ok,True,d) >70%,"{""answer"": ""D""}",54805,6804,4699,36.487,168 bullets,2026-12-18T08:24:49+00:00
+train,82,76,ok,False,Cannot answer due to execution failure.,"{""answer"": ""18217 k""}",143440,27927,7297,129.857,170 bullets,2026-12-18T08:28:00+00:00
+train,83,369,ok,True,c,"{""answer"": ""C""}",54245,1595,1161,10.634,170 bullets,2026-12-18T08:28:19+00:00
+train,84,154,ok,False,a. 132,"{""answer"": ""B""}",122713,23347,13644,93.868,173 bullets,2026-12-18T08:30:51+00:00
+train,85,128,ok,False,D,"{""answer"": ""H""}",101349,16864,12628,87.435,175 bullets,2026-12-18T08:32:48+00:00
+train,86,261,ok,True,f,"{""answer"": ""F""}",66188,7938,6563,20.914,176 bullets,2026-12-18T08:33:37+00:00
+train,87,283,ok,False,d,"{""answer"": ""A""}",98161,6461,4133,33.92,177 bullets,2026-12-18T08:34:30+00:00
+train,88,282,ok,False,e,"{""answer"": ""F""}",103006,21474,17051,83.674,178 bullets,2026-12-18T08:36:39+00:00
+train,89,78,ok,False,N/A,"{""answer"": ""9.388%""}",141014,16448,9488,59.613,180 bullets,2026-12-18T08:38:18+00:00
+train,90,462,ok,True,b. No,"{""answer"": ""B""}",68559,6741,4501,27.853,183 bullets,2026-12-18T08:39:02+00:00
+train,91,424,ok,True,FLOOR,"{""answer"": ""FLOOR""}",58314,4400,3908,11.175,184 bullets,2026-12-18T08:39:34+00:00
+train,92,279,ok,False,e,"{""answer"": ""A""}",112950,16455,8717,54.961,185 bullets,2026-12-18T08:41:17+00:00
+train,93,148,ok,False,"e. $9,439","{""answer"": ""F""}",118686,16719,12168,62.086,187 bullets,2026-12-18T08:42:55+00:00
+train,94,186,ok,True,I,"{""answer"": ""I""}",77752,13831,12513,23.781,187 bullets,2026-12-18T08:44:14+00:00
+train,95,318,ok,True,b,"{""answer"": ""B""}",99760,8541,6126,25.897,190 bullets,2026-12-18T08:45:06+00:00
+train,96,49,ok,False,0,"{""answer"": ""4""}",119665,12000,7111,51.392,193 bullets,2026-12-18T08:46:26+00:00
+train,97,284,ok,False,e,"{""answer"": ""B""}",102916,24720,9722,92.257,195 bullets,2026-12-18T08:48:43+00:00
+train,98,358,ok,True,d,"{""answer"": ""D""}",61600,1798,1183,9.92,196 bullets,2026-12-18T08:49:01+00:00
+train,99,59,ok,False,Analysis failed due to incorrect data extraction; total score cannot be computed.,"{""answer"": ""178052""}",104976,12238,7530,49.486,201 bullets,2026-12-18T08:50:20+00:00
+train,100,249,ok,True,e,"{""answer"": ""E""}",70417,7878,6216,28.938,203 bullets,2026-12-18T08:51:13+00:00
+train,101,295,ok,False,c,"{""answer"": ""B""}",111510,27226,9362,125.73,206 bullets,2026-12-18T08:53:47+00:00
+train,102,63,ok,False,F. 16,"{""answer"": ""I""}",112789,10786,7771,42.727,207 bullets,2026-12-18T08:54:59+00:00
+train,103,194,ok,True,"D. $1,252,179","{""answer"": ""D""}",99280,24375,8302,44.928,209 bullets,2026-12-18T08:57:16+00:00
+train,104,113,ok,False,"Analysis failed, no results.","{""answer"": ""{'Q': 11, '# of words': 108, 'Xth word': 'BASIC', 'Highest Word': 'SQUAB', 'Highest Score': 36}""}",115491,18733,14604,92.099,211 bullets,2026-12-18T08:59:21+00:00
+train,105,81,ok,False,Unable to determine; the script failed to locate the Sculpted DSCR row in the Inputs worksheet.,"{""answer"": ""1.588""}",145554,19094,6321,99.296,214 bullets,2026-12-18T09:01:16+00:00
+train,106,175,ok,True,E,"{""answer"": ""E""}",72662,2483,1841,11.28,215 bullets,2026-12-18T09:01:41+00:00
+train,107,330,ok,True,c,"{""answer"": ""C""}",71191,5245,3905,19.439,217 bullets,2026-12-18T09:02:19+00:00
+train,108,119,ok,True,Antioch,"{""answer"": ""Antioch""}",77063,2314,1706,12.522,217 bullets,2026-12-18T09:02:43+00:00
+train,109,367,ok,True,a,"{""answer"": ""A""}",68285,1725,1140,8.93,218 bullets,2026-12-18T09:03:03+00:00
+train,110,414,ok,True,MATCH,"{""answer"": ""MATCH""}",68460,2502,1844,12.391,220 bullets,2026-12-18T09:03:26+00:00
+train,111,124,ok,False,F,"{""answer"": ""G""}",120240,12037,8955,50.95,221 bullets,2026-12-18T09:04:41+00:00
+train,112,418,ok,True,ABS,"{""answer"": ""ABS""}",68721,1668,1319,10.425,222 bullets,2026-12-18T09:04:59+00:00
+train,113,120,ok,True,D,"{""answer"": ""D""}",78631,5647,4643,25.824,223 bullets,2026-12-18T09:05:38+00:00
+train,114,378,ok,True,c,"{""answer"": ""C""}",69484,1709,1196,9.562,224 bullets,2026-12-18T09:05:57+00:00
+train,115,118,ok,True,C,"{""answer"": ""C""}",78486,3263,2374,17.715,225 bullets,2026-12-18T09:06:25+00:00
+train,116,271,ok,True,e,"{""answer"": ""E""}",82215,9058,6921,25.405,225 bullets,2026-12-18T09:07:25+00:00
+train,117,190,ok,False,D,"{""answer"": ""F""}",139051,21754,11251,106.528,228 bullets,2026-12-18T09:09:39+00:00
+train,118,207,ok,True,E,"{""answer"": ""E""}",78911,8706,7438,27.983,229 bullets,2026-12-18T09:10:32+00:00
+train,119,15,ok,True,a,"{""answer"": ""A""}",71129,1800,1324,10.768,230 bullets,2026-12-18T09:10:53+00:00
+train,120,304,ok,True,a,"{""answer"": ""A""}",74777,6605,4655,19.73,233 bullets,2026-12-18T09:11:38+00:00
+train,121,381,ok,False,b,"{""answer"": ""A""}",119297,8976,4999,39.3,237 bullets,2026-12-18T09:12:41+00:00
+train,122,379,ok,True,c,"{""answer"": ""C""}",72673,1841,1361,9.87,238 bullets,2026-12-18T09:13:01+00:00
+train,123,86,ok,False,N/A,"{""answer"": ""10.309%""}",172368,19904,7629,61.395,240 bullets,2026-12-18T09:14:55+00:00
+train,124,142,ok,False,b,"{""answer"": ""C""}",122366,11887,6146,52.582,242 bullets,2026-12-18T09:16:13+00:00
+train,125,91,ok,False,Execution failed due to data extraction error; unable to compute the optimal equity investment.,"{""answer"": ""OS 4, 17236 k""}",163861,21545,10358,74.955,246 bullets,2026-12-18T09:18:19+00:00
+train,126,399,ok,True,MID,"{""answer"": ""MID""}",75077,1895,1467,10.225,247 bullets,2026-12-18T09:18:39+00:00
+train,127,307,ok,True,a,"{""answer"": ""A""}",79018,6409,4733,22.921,249 bullets,2026-12-18T09:19:24+00:00
+train,128,246,ok,True,D,"{""answer"": ""D""}",112246,9466,5569,27.573,251 bullets,2026-12-18T09:20:24+00:00
+train,129,276,ok,True,c,"{""answer"": ""C""}",84968,5141,3826,23.567,251 bullets,2026-12-18T09:21:05+00:00
+train,130,253,ok,True,b,"{""answer"": ""B""}",86918,16482,13699,33.302,253 bullets,2026-12-18T09:22:35+00:00
+train,131,433,ok,True,RANDBETWEEN,"{""answer"": ""RANDBETWEEN""}",77090,1670,1141,8.647,254 bullets,2026-12-18T09:22:52+00:00
+train,132,10,ok,False,D,"{""answer"": ""I""}",141654,37433,34019,138.154,257 bullets,2026-12-18T09:26:05+00:00
+train,133,216,ok,True,2054,"{""answer"": ""2054""}",86507,7621,6471,24.186,258 bullets,2026-12-18T09:26:54+00:00
+train,134,160,ok,True,B,"{""answer"": ""B""}",90746,5644,4073,20.037,259 bullets,2026-12-18T09:27:34+00:00
+train,135,208,ok,True,D,"{""answer"": ""D""}",86982,6921,5405,27.294,261 bullets,2026-12-18T09:28:20+00:00
+train,136,454,ok,True,b,"{""answer"": ""B""}",91268,5869,4773,19.676,262 bullets,2026-12-18T09:28:59+00:00
+train,137,168,ok,True,a) 298.3m,"{""answer"": ""a""}",81875,4002,3090,14.129,262 bullets,2026-12-18T09:29:29+00:00
+train,138,60,ok,False,1,"{""answer"": ""23""}",130037,14433,9063,69.174,264 bullets,2026-12-18T09:30:59+00:00
+train,139,218,ok,False,E,"{""answer"": ""A""}",139696,10657,7684,47.651,266 bullets,2026-12-18T09:39:00+00:00
+train,140,46,ok,False,C,"{""answer"": ""D""}",155329,27583,22054,81.536,268 bullets,2026-12-18T09:41:25+00:00
+online,1,152,ok,False,c,"{""answer"": ""A""}",156463,12488,6482,48.032,269 bullets,2026-12-18T09:42:41+00:00
+online,2,183,ok,False,576.49,"{""answer"": ""$575.83m""}",90433,23050,20183,81.522,272 bullets,2026-12-18T09:44:44+00:00
+online,3,75,ok,False,Analysis failed; Equity IRR not computed.,"{""answer"": ""9.424%""}",177009,14560,6801,50.125,274 bullets,2026-12-18T09:46:12+00:00
+online,4,383,ok,True,b. 0.2815 AUD/kWh,"{""answer"": ""B""}",89608,6352,5000,27.035,275 bullets,2026-12-18T09:46:53+00:00
+online,5,50,ok,False,Execution failed; unable to compute 2027 net cash flow.,"{""answer"": ""$5753961""}",165874,21519,11401,66.427,292 bullets,2026-12-18T09:48:57+00:00
+online,6,11,ok,False,Failed to compute due to missing data.,"{""answer"": ""1661626""}",164171,17073,9429,68.121,294 bullets,2026-12-18T09:50:44+00:00
+online,7,254,ok,True,d,"{""answer"": ""D""}",98204,16938,14037,25.006,297 bullets,2026-12-18T09:52:24+00:00
+online,8,195,ok,True,H,"{""answer"": ""H""}",110453,9467,8298,26.449,299 bullets,2026-12-18T09:53:23+00:00
+online,9,80,ok,False,Data not available.,"{""answer"": ""16478 k""}",193076,22176,10905,78.427,301 bullets,2026-12-18T09:55:26+00:00
+online,10,17,ok,True,d,"{""answer"": ""D""}",89311,1955,1540,10.747,302 bullets,2026-12-18T09:55:48+00:00
+online,11,464,ok,True,d,"{""answer"": ""D""}",96978,4223,3041,24.461,304 bullets,2026-12-18T09:56:23+00:00
+online,12,452,ok,False,a,"{""answer"": ""B""}",102062,6917,5395,25.567,305 bullets,2026-12-18T09:57:08+00:00
+online,13,281,ok,False,c,"{""answer"": ""F""}",152332,14849,9457,49.712,305 bullets,2026-12-18T09:58:31+00:00
+online,14,135,ok,False,The answer cannot be determined because the code failed due to missing prime values in the Check_Sum worksheet.,"{""answer"": ""113542""}",152936,12336,8671,47.874,306 bullets,2026-12-18T09:59:44+00:00
+online,15,263,ok,True,b,"{""answer"": ""B""}",99777,7529,6647,27.507,307 bullets,2026-12-18T10:00:33+00:00
+online,16,226,ok,True,12765000000,"{""answer"": ""E""}",162219,19049,12479,75.012,308 bullets,2026-12-18T10:02:34+00:00
+online,17,101,ok,False,D,"{""answer"": ""F""}",156688,15216,11365,47.069,309 bullets,2026-12-18T10:04:09+00:00
+online,18,443,ok,True,RATE,"{""answer"": ""RATE""}",91458,1953,1457,10.749,310 bullets,2026-12-18T10:04:29+00:00
+online,19,4,ok,True,H,"{""answer"": ""H""}",110045,8361,7062,31.498,310 bullets,2026-12-18T10:05:22+00:00
+online,20,329,ok,True,a,"{""answer"": ""A""}",94297,4219,3334,23.396,311 bullets,2026-12-18T10:05:56+00:00
+online,21,298,ok,False,c,"{""answer"": ""B""}",120866,14773,6398,31.947,313 bullets,2026-12-18T10:07:28+00:00
+online,22,300,ok,True,c. 11 rolls,"{""answer"": ""C""}",95566,6861,5401,28.775,316 bullets,2026-12-18T10:08:34+00:00
+online,23,93,ok,False,"N/A, N/A","{""answer"": ""OS 3, 67951 k""}",199527,24210,13072,95.528,317 bullets,2026-12-18T10:10:57+00:00
+online,24,85,ok,False,Data missing due to truncated output.,"{""answer"": ""1.493""}",127821,8037,5987,28.948,319 bullets,2026-12-18T10:11:48+00:00
+online,25,287,ok,True,c,"{""answer"": ""C""}",106695,8436,3324,26.388,322 bullets,2026-12-18T10:12:44+00:00
+online,26,126,ok,True,30,"{""answer"": ""30""}",103868,4946,3998,24.613,323 bullets,2026-12-18T10:13:19+00:00
+online,27,325,ok,True,c,"{""answer"": ""C""}",97624,5434,4551,24.299,324 bullets,2026-12-18T10:13:55+00:00
+online,28,289,ok,False,d,"{""answer"": ""F""}",105414,7888,5176,28.399,327 bullets,2026-12-18T10:14:47+00:00
+online,29,184,ok,True,E,"{""answer"": ""E""}",114080,13225,11870,41.277,328 bullets,2026-12-18T10:16:09+00:00
+online,30,150,ok,False,c,"{""answer"": ""E""}",178544,18263,11706,68.321,331 bullets,2026-12-18T10:17:57+00:00
+online,31,315,ok,True,c. 46,"{""answer"": ""C""}",137661,10990,8279,36.185,333 bullets,2026-12-18T10:19:08+00:00
+online,32,390,ok,False,30 June 2018,"{""answer"": ""C""}",105916,29870,26863,70.552,334 bullets,2026-12-18T10:21:48+00:00
+online,33,327,ok,True,a,"{""answer"": ""A""}",100723,4436,3291,24.616,335 bullets,2026-12-18T10:22:23+00:00
+online,34,450,ok,False,b,"{""answer"": ""C""}",109983,7626,6111,31.184,336 bullets,2026-12-18T10:23:16+00:00
+online,35,140,ok,False,d,"{""answer"": ""B""}",162592,12599,7934,50.236,338 bullets,2026-12-18T10:24:37+00:00
+online,36,428,ok,True,MOD,"{""answer"": ""MOD""}",98484,1756,1342,11.519,339 bullets,2026-12-18T10:24:57+00:00
+online,37,337,ok,True,c,"{""answer"": ""C""}",109271,10238,7546,41.589,341 bullets,2026-12-18T10:26:02+00:00
+online,38,288,ok,False,c,"{""answer"": ""A""}",107613,6541,5179,30.781,343 bullets,2026-12-18T10:26:49+00:00
+online,39,374,ok,True,a,"{""answer"": ""A""}",100153,2484,1973,12.788,344 bullets,2026-12-18T10:27:11+00:00
+online,40,247,ok,True,b,"{""answer"": ""B""}",107617,5792,4773,18.472,344 bullets,2026-12-18T10:27:50+00:00
+online,41,134,ok,False,Unable to compute due to missing prime values in Check_Sum sheet.,"{""answer"": ""98996""}",167206,11083,8073,48.234,344 bullets,2026-12-18T10:29:01+00:00
+online,42,275,ok,True,"d. $7,245","{""answer"": ""D""}",112009,9914,7700,36.093,346 bullets,2026-12-18T10:29:58+00:00
+online,43,129,ok,False,F,"{""answer"": ""E""}",170166,16071,12476,70.026,346 bullets,2026-12-18T10:31:38+00:00
+online,44,352,ok,True,a,"{""answer"": ""A""}",101271,4077,3215,17.006,347 bullets,2026-12-18T10:32:09+00:00
+online,45,274,ok,True,c,"{""answer"": ""C""}",164775,17863,14773,54.095,348 bullets,2026-12-18T10:33:48+00:00
+online,46,205,ok,False,C,"{""answer"": ""D""}",183521,11498,8661,52.932,348 bullets,2026-12-18T10:34:59+00:00
+online,47,312,ok,True,c,"{""answer"": ""C""}",139323,4712,3703,21.41,348 bullets,2026-12-18T10:35:35+00:00
+online,48,355,ok,True,d,"{""answer"": ""D""}",102017,5334,4280,21.979,349 bullets,2026-12-18T10:36:10+00:00
+online,49,286,ok,False,d,"{""answer"": ""E""}",109910,7020,5031,28.628,350 bullets,2026-12-18T10:36:59+00:00
+online,50,74,ok,False,"Execution error, cannot determine.","{""answer"": ""31 Dec 2029""}",197243,7357,5029,39.649,351 bullets,2026-12-18T10:37:55+00:00
+online,51,189,ok,True,A,"{""answer"": ""A""}",119975,4102,3189,16.171,351 bullets,2026-12-18T13:36:01+00:00
+online,52,415,ok,True,OFFSET,"{""answer"": ""OFFSET""}",102553,4263,3555,24.144,352 bullets,2026-12-18T13:36:33+00:00
+online,53,406,ok,True,NETWORKDAYS,"{""answer"": ""NETWORKDAYS""}",102464,1960,1611,11.701,352 bullets,2026-12-18T13:36:53+00:00
+online,54,357,ok,True,a,"{""answer"": ""A""}",102558,1780,1302,10.854,353 bullets,2026-12-18T13:37:10+00:00
+online,55,220,ok,False,B,"{""answer"": ""E""}",174658,12545,9679,52.093,355 bullets,2026-12-18T13:38:23+00:00
+online,56,238,ok,False,C,"{""answer"": ""D""}",202389,11110,7176,40.062,357 bullets,2026-12-18T13:39:32+00:00
+online,57,368,ok,True,d,"{""answer"": ""D""}",103656,1888,1414,9.796,358 bullets,2026-12-18T13:39:50+00:00
+online,58,48,ok,False,C,"{""answer"": ""B""}",126467,7723,4557,24.382,360 bullets,2026-12-18T13:40:36+00:00
+online,59,244,ok,True,C,"{""answer"": ""C""}",199902,11597,8551,54.99,362 bullets,2026-12-18T13:41:48+00:00
+online,60,174,ok,True,F,"{""answer"": ""F""}",110285,6287,5379,17.873,363 bullets,2026-12-18T13:42:26+00:00
+online,61,162,ok,False,H,"{""answer"": ""G""}",121069,13972,10499,24.273,364 bullets,2026-12-18T13:43:41+00:00
+online,62,370,ok,True,a,"{""answer"": ""A""}",106503,4498,3388,20.17,365 bullets,2026-12-18T13:44:15+00:00
+online,63,149,ok,False,b,"{""answer"": ""A""}",130624,6295,4130,23.431,367 bullets,2026-12-18T13:44:55+00:00
+online,64,211,ok,True,F,"{""answer"": ""F""}",115029,9814,8445,43.492,368 bullets,2026-12-18T13:45:55+00:00
+online,65,43,ok,False,C,"{""answer"": ""A""}",187900,9659,7201,33.648,370 bullets,2026-12-18T13:46:58+00:00
+online,66,106,ok,False,"7, LANNER, ALTERN, 6","{""answer"": ""{'Q': 4, '# of words': 7, 'Xth word': 'LANNER', 'Highest Word': 'ALTERN', 'Highest Score': 9}""}",118758,8880,6525,32.129,370 bullets,2026-12-18T13:47:56+00:00
+online,67,199,ok,True,B,"{""answer"": ""B""}",129125,10339,9327,42.067,370 bullets,2026-12-18T13:48:54+00:00
+online,68,409,ok,True,YEARFRAC,"{""answer"": ""YEARFRAC""}",107094,2219,1673,12.551,371 bullets,2026-12-18T13:49:14+00:00
+online,69,419,ok,True,CEILING,"{""answer"": ""CEILING""}",107320,2695,2100,13.445,372 bullets,2026-12-18T13:49:37+00:00
+online,70,2,ok,True,I,"{""answer"": ""I""}",124099,4830,4078,20.714,373 bullets,2026-12-18T13:50:08+00:00
+online,71,404,ok,True,EDATE,"{""answer"": ""EDATE""}",107836,1567,1060,9.028,374 bullets,2026-12-18T13:50:25+00:00
+online,72,361,ok,True,c,"{""answer"": ""C""}",108268,1995,1464,12.136,375 bullets,2026-12-18T13:50:44+00:00
+online,73,180,ok,True,A,"{""answer"": ""A""}",116422,24724,21542,73.917,377 bullets,2026-12-18T13:52:44+00:00
+online,74,177,ok,True,E,"{""answer"": ""E""}",113852,15094,14346,51.836,378 bullets,2026-12-18T13:54:00+00:00
+online,75,40,ok,True,c,"{""answer"": ""C""}",111482,9850,8057,32.93,381 bullets,2026-12-18T13:54:56+00:00
+online,76,193,ok,False,D,"{""answer"": ""A""}",132902,9887,7939,27.253,382 bullets,2026-12-18T13:55:56+00:00
+online,77,236,ok,True,85300000,"{""answer"": ""85300000""}",138844,19358,13812,48.346,387 bullets,2026-12-18T13:57:37+00:00
+online,78,12,ok,False,297499,"{""answer"": ""323272""}",131019,10970,8519,34.387,389 bullets,2026-12-18T13:58:38+00:00
+online,79,257,ok,False,c,"{""answer"": ""A""}",181328,25665,20462,84.758,392 bullets,2026-12-18T14:01:01+00:00
+online,80,62,ok,False,A,"{""answer"": ""B""}",183280,8282,5452,37.249,393 bullets,2026-12-18T14:02:01+00:00
+online,81,130,ok,False,Cannot compute; prime values missing.,"{""answer"": ""114284""}",185687,13901,10752,58.699,394 bullets,2026-12-18T14:03:27+00:00
+online,82,116,ok,False,Execution failed; no output produced.,"{""answer"": ""{'Q': 14, '# of words': 115, 'Xth word': 'FLAME', 'Highest Word': 'XYLEM', 'Highest Score': 36}""}",183773,14482,11138,57.807,396 bullets,2026-12-18T14:04:57+00:00
+online,83,461,ok,False,b,"{""answer"": ""A""}",125274,6843,4433,26.427,397 bullets,2026-12-18T14:05:43+00:00
+online,84,395,ok,True,a. Year 2,"{""answer"": ""A""}",118410,7103,4938,18.812,399 bullets,2026-12-18T14:06:30+00:00
+online,85,439,ok,True,IPMT,"{""answer"": ""IPMT""}",114273,2049,1498,10.86,400 bullets,2026-12-18T14:06:51+00:00
+online,86,364,ok,True,d,"{""answer"": ""D""}",114663,2468,1833,13.179,401 bullets,2026-12-18T14:07:12+00:00
+online,87,115,ok,False,"82, STEEDS, KESHES, 30","{""answer"": ""{'Q': 13, '# of words': 82, 'Xth word': 'STEEDS', 'Highest Word': 'KESHES', 'Highest Score': 24}""}",125430,10595,8271,36.05,403 bullets,2026-12-18T14:08:27+00:00
+online,88,3,ok,False,The output does not contain the total revenue; the code only explored assumptions and did not compute it.,"{""answer"": ""A""}",136554,6600,4879,21.718,404 bullets,2026-12-18T14:09:12+00:00
+online,89,465,ok,False,b,"{""answer"": ""A""}",128274,8485,5631,29.641,406 bullets,2026-12-18T14:10:06+00:00
+online,90,308,ok,False,12.878 kWh,"{""answer"": ""A""}",120342,7529,5496,24.838,410 bullets,2026-12-18T14:10:56+00:00
+online,91,24,ok,True,b,"{""answer"": ""B""}",118179,7286,6254,35.967,411 bullets,2026-12-18T14:11:42+00:00
+online,92,265,ok,True,a,"{""answer"": ""A""}",130119,6466,4186,16.952,412 bullets,2026-12-18T14:12:26+00:00
+online,93,66,ok,True,F,"{""answer"": ""F""}",132273,11367,8574,39.114,414 bullets,2026-12-18T14:13:30+00:00
+online,94,302,ok,True,b. 53%,"{""answer"": ""B""}",121513,4752,3526,19.049,415 bullets,2026-12-18T14:14:03+00:00
+online,95,39,ok,True,b,"{""answer"": ""B""}",121198,9176,7963,31.177,416 bullets,2026-12-18T14:14:57+00:00
+online,96,437,ok,True,EFFECT,"{""answer"": ""EFFECT""}",118897,2013,1592,12.733,417 bullets,2026-12-18T14:15:18+00:00
+online,97,83,ok,False,Data unavailable,"{""answer"": ""31 Mar 2028""}",155070,10859,8724,35.856,419 bullets,2026-12-18T14:16:23+00:00
+online,98,25,ok,False,c,"{""answer"": ""A""}",120531,5444,4401,18.738,420 bullets,2026-12-18T14:16:59+00:00
+online,99,413,ok,True,INDIRECT,"{""answer"": ""INDIRECT""}",119825,2068,1593,10.42,421 bullets,2026-12-18T14:17:20+00:00
+online,100,229,ok,True,I,"{""answer"": ""I""}",138759,13512,10152,28.97,423 bullets,2026-12-18T14:18:34+00:00
+online,101,29,ok,True,d,"{""answer"": ""D""}",121141,2090,1526,11.973,424 bullets,2026-12-18T14:18:54+00:00
+online,102,306,ok,True,d,"{""answer"": ""D""}",125083,9697,8490,41.75,424 bullets,2026-12-18T14:19:53+00:00
+online,103,111,ok,True,"14, TANGI, AGING, 12.0","{""answer"": ""{'Q': 9, '# of words': 14, 'Xth word': 'TANGI', 'Highest Word': 'AGING', 'Highest Score': 12}""}",136293,17856,10916,54.709,427 bullets,2026-12-18T14:21:41+00:00
+online,104,19,ok,True,d,"{""answer"": ""D""}",122650,3641,3086,18.53,428 bullets,2026-12-18T14:22:13+00:00
+online,105,341,ok,True,a,"{""answer"": ""A""}",129567,10127,8296,35.681,428 bullets,2026-12-18T14:23:16+00:00
+online,106,356,ok,True,b,"{""answer"": ""B""}",122443,2333,1691,12.037,429 bullets,2026-12-18T14:23:38+00:00
+online,107,435,ok,True,DB,"{""answer"": ""DB""}",122405,2094,1670,11.079,430 bullets,2026-12-18T14:23:59+00:00
+online,108,105,ok,False,20 / ASSERT / ARMETS / 16,"{""answer"": ""{'Q': 3, '# of words': 20, 'Xth word': 'ASSERT', 'Highest Word': 'MARSES', 'Highest Score': 15}""}",137770,13884,7605,34.548,431 bullets,2026-12-18T14:25:29+00:00
+online,109,188,ok,False,D,"{""answer"": ""E""}",226838,24832,9610,58.322,433 bullets,2026-12-18T14:27:52+00:00
+online,110,54,ok,False,C,"{""answer"": ""B""}",131931,11604,9556,34.18,435 bullets,2026-12-18T14:29:01+00:00
+online,111,235,ok,False,Execution failed.,"{""answer"": ""241449527""}",214778,18967,13183,66.634,437 bullets,2026-12-18T14:30:50+00:00
+online,112,97,ok,True,A,"{""answer"": ""A""}",134957,13605,11662,28.399,439 bullets,2026-12-18T14:32:13+00:00
+online,113,192,ok,False,Execution failed: Profile 3 data not found; cannot determine count.,"{""answer"": ""G""}",225075,24509,14357,77.852,441 bullets,2026-12-18T14:34:33+00:00
+online,114,206,ok,True,D,"{""answer"": ""D""}",147312,8159,6961,31.782,442 bullets,2026-12-18T14:35:24+00:00
+online,115,122,ok,True,Ani,"{""answer"": ""Ani""}",135793,5031,3458,25.886,444 bullets,2026-12-18T14:36:01+00:00
+online,116,362,ok,True,d,"{""answer"": ""D""}",125651,1987,1544,11.579,445 bullets,2026-12-18T14:36:22+00:00
+online,117,457,ok,False,b,"{""answer"": ""A""}",137618,6696,4613,26.68,447 bullets,2026-12-18T14:37:07+00:00
+online,118,14,ok,True,d,"{""answer"": ""D""}",126165,2937,2468,15.672,448 bullets,2026-12-18T14:37:33+00:00
+online,119,382,ok,False,b,"{""answer"": ""A""}",133297,7046,5036,23.677,450 bullets,2026-12-18T14:38:21+00:00
+online,120,347,ok,True,b. $5.00,"{""answer"": ""B""}",127598,3455,2358,16.268,451 bullets,2026-12-18T14:38:48+00:00
+online,121,241,ok,False,C,"{""answer"": ""A""}",240052,11791,6385,53.954,453 bullets,2026-12-18T14:40:05+00:00
+online,122,268,ok,True,c,"{""answer"": ""C""}",139888,14155,11572,47.839,454 bullets,2026-12-18T14:41:23+00:00
+online,123,359,ok,True,c,"{""answer"": ""C""}",127817,2353,1886,12.586,455 bullets,2026-12-18T14:41:44+00:00
+online,124,251,ok,True,a,"{""answer"": ""A""}",137282,25410,22784,65.952,457 bullets,2026-12-18T14:44:10+00:00
+online,125,5,ok,True,C,"{""answer"": ""C""}",146522,12661,11525,49.013,457 bullets,2026-12-18T14:45:22+00:00
+online,126,328,ok,True,c,"{""answer"": ""C""}",132068,3987,2656,23.087,459 bullets,2026-12-18T14:45:54+00:00
+online,127,397,ok,True,LEFT,"{""answer"": ""LEFT""}",128849,1512,1071,10.7,460 bullets,2026-12-18T14:46:15+00:00
+online,128,446,ok,False,c,"{""answer"": ""B""}",144878,12344,6450,37.052,462 bullets,2026-12-18T14:47:35+00:00
+online,129,398,ok,True,LEN,"{""answer"": ""LEN""}",129407,2924,2451,17.008,463 bullets,2026-12-18T14:48:02+00:00
+online,130,293,ok,False,b,"{""answer"": ""D""}",210069,14267,10322,59.619,464 bullets,2026-12-18T14:49:35+00:00
+online,131,422,ok,True,EXP,"{""answer"": ""EXP""}",129955,1949,1570,13.57,465 bullets,2026-12-18T14:49:56+00:00
+online,132,248,ok,True,d,"{""answer"": ""D""}",137290,10500,6646,46.908,466 bullets,2026-12-18T14:50:59+00:00
+online,133,84,ok,False,0.000%,"{""answer"": ""9.088%""}",252617,18723,12292,48.256,467 bullets,2026-12-18T14:52:50+00:00
+online,134,20,ok,True,c,"{""answer"": ""C""}",130959,2186,1540,12.8,468 bullets,2026-12-18T14:53:12+00:00
+online,135,36,ok,True,d,"{""answer"": ""D""}",130973,1759,1325,10.475,469 bullets,2026-12-18T14:53:32+00:00
+online,136,144,ok,True,c,"{""answer"": ""C""}",212655,15939,10328,60.195,471 bullets,2026-12-18T15:09:33+00:00
+online,137,403,ok,True,TRIM,"{""answer"": ""TRIM""}",131613,1932,1516,12.173,472 bullets,2026-12-18T15:09:52+00:00
+online,138,212,ok,True,C,"{""answer"": ""C""}",139704,7962,6927,27.627,472 bullets,2026-12-18T15:10:42+00:00
+online,139,292,ok,False,c,"{""answer"": ""F""}",213846,14872,10145,52.85,474 bullets,2026-12-18T15:12:14+00:00
+online,140,321,ok,True,a,"{""answer"": ""A""}",136260,4548,2552,20.624,476 bullets,2026-12-18T15:12:55+00:00
+online,141,394,ok,True,"b. $930,343","{""answer"": ""B""}",137145,7904,5821,26.127,479 bullets,2026-12-18T15:13:43+00:00
+online,142,173,ok,True,I,"{""answer"": ""I""}",139810,15447,14122,57.606,481 bullets,2026-12-18T15:15:11+00:00
+online,143,373,ok,True,b,"{""answer"": ""B""}",134040,1835,1366,11.12,481 bullets,2026-12-18T15:15:30+00:00
+online,144,345,ok,False,,"{""answer"": ""C""}",134231,2426,1753,14.423,482 bullets,2026-12-18T15:15:52+00:00
+online,145,103,ok,False,"7, ALIBI, N/A, N/A","{""answer"": ""{'Q': 1, '# of words': 7, 'Xth word': 'ALIBI', 'Highest Word': 'BIALY', 'Highest Score': 21}""}",217122,19401,15352,75.658,483 bullets,2026-12-18T15:17:57+00:00
+online,146,224,ok,False,H,"{""answer"": ""14978914492""}",150819,8976,4785,26.515,488 bullets,2026-12-18T15:19:00+00:00
+online,147,215,ok,True,1345868,"{""answer"": ""1345868""}",145885,13705,11340,47.038,488 bullets,2026-12-18T15:20:16+00:00
+online,148,73,ok,False,E,"{""answer"": ""D""}",262403,18835,10103,63.305,490 bullets,2026-12-18T15:22:11+00:00
+online,149,313,ok,True,d,"{""answer"": ""D""}",175799,8182,6320,23.174,490 bullets,2026-12-18T15:23:00+00:00
+online,150,96,ok,True,B,"{""answer"": ""B""}",151433,13169,11061,31.293,491 bullets,2026-12-18T15:24:19+00:00
+online,151,133,ok,False,0,"{""answer"": ""100376""}",148633,7917,5614,29.721,493 bullets,2026-12-18T15:25:09+00:00
+online,152,132,ok,True,Chalcedon,"{""answer"": ""Chalcedon""}",147690,8040,6038,35.014,495 bullets,2026-12-18T15:26:03+00:00
+online,153,98,ok,True,I,"{""answer"": ""I""}",228301,19121,14187,54.6,497 bullets,2026-12-18T15:27:53+00:00
+online,154,99,ok,True,E,"{""answer"": ""E""}",228244,33868,28979,117.095,499 bullets,2026-12-18T15:31:04+00:00
+online,155,258,ok,True,b,"{""answer"": ""B""}",148047,2206,1437,12.579,499 bullets,2026-12-18T15:31:26+00:00
+online,156,339,ok,False,c,"{""answer"": ""B""}",223319,17592,7156,63.051,500 bullets,2026-12-18T15:33:13+00:00
+online,157,391,ok,True,a,"{""answer"": ""A""}",141188,7585,6615,31.357,502 bullets,2026-12-18T15:34:01+00:00
+online,158,137,ok,False,1805,"{""answer"": ""41381""}",151071,6891,5342,26.594,503 bullets,2026-12-18T15:34:47+00:00
+online,159,67,ok,False,A,"{""answer"": ""F""}",222639,10544,7003,47.765,503 bullets,2026-12-18T15:35:54+00:00
+online,160,121,ok,True,78,"{""answer"": ""78""}",148685,5175,3663,22.101,506 bullets,2026-12-18T15:36:32+00:00
+online,161,400,ok,True,PROPER,"{""answer"": ""PROPER""}",139900,2140,1747,12.651,507 bullets,2026-12-18T15:36:53+00:00
+online,162,165,ok,False,281,"{""answer"": ""298""}",157884,17156,12768,44.945,510 bullets,2026-12-18T15:38:26+00:00
+online,163,125,ok,False,F,"{""answer"": ""B""}",227989,9657,6826,40.456,511 bullets,2026-12-18T15:39:28+00:00
+online,164,445,ok,True,NPV,"{""answer"": ""NPV""}",141041,2479,1896,12.576,512 bullets,2026-12-18T15:39:49+00:00
+online,165,317,ok,True,b,"{""answer"": ""B""}",181312,7355,5517,24.712,512 bullets,2026-12-18T15:40:39+00:00
+online,166,219,ok,False,A,"{""answer"": ""H""}",153882,9687,7785,30.403,514 bullets,2026-12-18T15:41:39+00:00
+online,167,360,ok,True,d,"{""answer"": ""D""}",141904,4445,3821,23.755,515 bullets,2026-12-18T15:42:12+00:00
+online,168,187,ok,True,C,"{""answer"": ""C""}",160822,17031,15342,45.057,517 bullets,2026-12-18T15:43:47+00:00
+online,169,350,ok,True,a,"{""answer"": ""A""}",142587,2851,2379,13.964,517 bullets,2026-12-18T15:44:14+00:00
+online,170,453,ok,True,a. Yes,"{""answer"": ""A""}",152330,5107,3872,22.954,518 bullets,2026-12-18T15:44:50+00:00
+online,171,431,ok,True,PI,"{""answer"": ""PI""}",142454,1810,1383,11.748,519 bullets,2026-12-18T15:45:10+00:00
+online,172,234,ok,True,1175387,"{""answer"": ""1175387""}",162441,26231,23237,87.475,519 bullets,2026-12-18T15:47:21+00:00
+online,173,455,ok,True,b,"{""answer"": ""B""}",151142,5882,4115,24.302,521 bullets,2026-12-18T15:48:00+00:00
+online,174,278,ok,True,f,"{""answer"": ""F""}",229778,14333,10601,43.23,521 bullets,2026-12-18T15:49:25+00:00
+online,175,182,ok,True,C,"{""answer"": ""C""}",149332,9693,8059,31.188,523 bullets,2026-12-18T15:50:19+00:00
+online,176,250,ok,False,39871,"{""answer"": ""B""}",153934,26275,23434,55.107,525 bullets,2026-12-18T15:52:49+00:00
+online,177,87,ok,False,1.542,"{""answer"": ""1.613""}",285556,28120,11522,83.964,526 bullets,2026-12-18T15:55:25+00:00
+online,178,245,ok,False,D,"{""answer"": ""C""}",263277,13091,8058,62.03,528 bullets,2026-12-18T15:56:54+00:00
+online,179,77,ok,False,Unable to determine: the script did not find the Sculpted DSCR for Scenario 4 in the input data.,"{""answer"": ""1.539""}",178442,5176,3347,19.552,530 bullets,2026-12-18T15:57:32+00:00
+online,180,460,ok,False,c,"{""answer"": ""D""}",236603,17831,6990,55.567,531 bullets,2026-12-18T15:59:22+00:00
+online,181,385,ok,True,a,"{""answer"": ""A""}",149946,10646,9625,36.762,531 bullets,2026-12-18T16:00:24+00:00
+online,182,434,ok,True,ACCRINT,"{""answer"": ""ACCRINT""}",146203,2197,1686,14.656,532 bullets,2026-12-18T16:00:46+00:00
+online,183,421,ok,True,EVEN,"{""answer"": ""EVEN""}",146375,1835,1290,11.95,533 bullets,2026-12-18T16:01:09+00:00
+online,184,143,ok,False,c,"{""answer"": ""D""}",238763,15719,9538,65.854,535 bullets,2026-12-18T16:02:54+00:00
+online,185,310,ok,False,b,"{""answer"": ""A""}",229777,13791,9868,58.631,537 bullets,2026-12-18T16:04:28+00:00
+online,186,260,ok,True,f,"{""answer"": ""F""}",157361,5946,4496,24.069,537 bullets,2026-12-18T16:05:12+00:00
+online,187,297,ok,True,c,"{""answer"": ""C""}",244537,16282,8596,69.655,539 bullets,2026-12-18T16:06:54+00:00
+online,188,285,ok,True,c,"{""answer"": ""C""}",243941,31970,9945,133.892,541 bullets,2026-12-18T16:09:53+00:00
+online,189,299,ok,False,b,"{""answer"": ""C""}",244704,24082,14508,94.404,541 bullets,2026-12-18T16:12:21+00:00
+online,190,169,ok,False,b,"{""answer"": ""d""}",151534,15845,14178,39.762,543 bullets,2026-12-18T16:13:45+00:00
+online,191,239,ok,False,C,"{""answer"": ""A""}",268536,10611,6534,47.733,543 bullets,2026-12-18T16:15:00+00:00
+online,192,82,ok,False,Data extraction failed; equity investment amount cannot be determined.,"{""answer"": ""22586 k""}",278347,17683,8963,78.101,548 bullets,2026-12-18T16:16:52+00:00
+online,193,331,ok,True,a,"{""answer"": ""A""}",152403,3420,2432,18.217,549 bullets,2026-12-18T16:17:23+00:00
+online,194,420,ok,True,COMBIN,"{""answer"": ""COMBIN""}",149794,2618,2120,16.518,550 bullets,2026-12-18T16:17:48+00:00
+online,195,323,ok,True,c,"{""answer"": ""C""}",153093,4837,3607,29.231,552 bullets,2026-12-18T16:18:28+00:00
+online,196,217,ok,False,D,"{""answer"": ""E""}",242127,13253,9798,62.27,557 bullets,2026-12-18T16:19:59+00:00
+online,197,353,ok,True,c,"{""answer"": ""C""}",151593,6463,5842,27.605,558 bullets,2026-12-18T16:20:47+00:00
+online,198,417,ok,True,ISTEXT,"{""answer"": ""ISTEXT""}",151520,1728,1286,12.302,559 bullets,2026-12-18T16:21:08+00:00
+online,199,44,ok,False,B,"{""answer"": ""I""}",256266,8798,6212,45.105,561 bullets,2026-12-18T16:22:15+00:00
+online,200,430,ok,True,ODD,"{""answer"": ""ODD""}",152490,2474,2077,14.602,561 bullets,2026-12-18T16:22:40+00:00
+online,201,58,ok,False,B,"{""answer"": ""F""}",240514,12548,8629,56.703,562 bullets,2026-12-18T16:25:36+00:00
+online,202,332,ok,True,c. 17,"{""answer"": ""C""}",155997,5977,4659,36.926,564 bullets,2026-12-18T16:26:23+00:00
+online,203,351,ok,True,"b. $50,000","{""answer"": ""B""}",153936,6048,5161,29.979,565 bullets,2026-12-18T16:27:05+00:00
+online,204,171,ok,True,b,"{""answer"": ""b""}",235455,13566,10739,44.043,566 bullets,2026-12-18T16:28:29+00:00
+online,205,68,ok,False,B. 1,"{""answer"": ""D""}",163147,11744,9341,44.721,568 bullets,2026-12-18T16:29:43+00:00
+online,206,153,ok,False,c,"{""answer"": ""F""}",258704,9535,6675,44.111,570 bullets,2026-12-18T16:30:53+00:00
+online,207,33,ok,True,a,"{""answer"": ""A""}",155013,4906,4292,23.202,571 bullets,2026-12-18T16:31:30+00:00
+online,208,407,ok,True,WEEKNUM,"{""answer"": ""WEEKNUM""}",154965,1643,1254,11.889,572 bullets,2026-12-18T16:31:52+00:00
+online,209,197,ok,True,D,"{""answer"": ""D""}",179002,6172,4111,18.827,573 bullets,2026-12-18T16:32:37+00:00
+online,210,272,ok,True,e,"{""answer"": ""E""}",168349,20347,17549,82.963,575 bullets,2026-12-18T16:34:40+00:00
+online,211,319,ok,False,b,"{""answer"": ""A""}",289720,16122,11834,69.553,577 bullets,2026-12-18T16:36:21+00:00
+online,212,22,ok,True,c,"{""answer"": ""C""}",157420,2569,1851,14.605,578 bullets,2026-12-18T16:36:44+00:00
+online,213,296,ok,False,c,"{""answer"": ""A""}",259036,15835,9148,63.632,581 bullets,2026-12-18T16:38:19+00:00
+online,214,233,ok,False,E,"{""answer"": ""B""}",283672,31812,21877,122.023,584 bullets,2026-12-18T16:41:18+00:00
+online,215,375,ok,True,b,"{""answer"": ""B""}",158855,2941,2351,19.672,585 bullets,2026-12-18T16:41:48+00:00
+online,216,56,ok,True,E,"{""answer"": ""E""}",166731,6628,4898,31.131,586 bullets,2026-12-18T16:42:36+00:00
+online,217,100,ok,False,Missing profit calculation results.,"{""answer"": ""$61,868""}",175941,8624,6794,31.455,589 bullets,2026-12-18T16:43:36+00:00
+online,218,262,ok,True,"d. $5,850,000","{""answer"": ""D""}",169894,7371,6327,36.321,589 bullets,2026-12-18T16:44:27+00:00
+online,219,230,ok,False,B,"{""answer"": ""H""}",273363,15777,9330,63.46,591 bullets,2026-12-18T16:46:09+00:00
+online,220,107,ok,False,3 RIBAND MINBAR 20,"{""answer"": ""{'Q': 5, '# of words': 3, 'Xth word': 'RIBAND', 'Highest Word': 'MINBAR', 'Highest Score': 17}""}",172019,12988,10539,48.584,591 bullets,2026-12-18T16:47:31+00:00
+online,221,256,ok,False,339,"{""answer"": ""F""}",170933,30157,27498,102.739,593 bullets,2026-12-18T16:50:28+00:00
+online,222,451,ok,False,b,"{""answer"": ""A""}",177574,11177,6373,30.698,594 bullets,2026-12-18T16:51:41+00:00
+online,223,213,ok,True,G,"{""answer"": ""G""}",170001,9822,8272,41.085,595 bullets,2026-12-18T16:52:43+00:00
+online,224,372,ok,True,d,"{""answer"": ""D""}",161799,2039,1534,13.259,596 bullets,2026-12-18T16:53:05+00:00
+online,225,436,ok,True,DOLLARDE,"{""answer"": ""DOLLARDE""}",161917,2349,1733,13.471,597 bullets,2026-12-18T16:53:32+00:00
+online,226,32,ok,False,a,"{""answer"": ""C""}",162769,9558,8315,45.848,599 bullets,2026-12-18T16:54:32+00:00
+online,227,232,ok,False,E. 17.0%,"{""answer"": ""B""}",181337,11941,9083,30.904,600 bullets,2026-12-18T16:55:43+00:00
+online,228,198,ok,True,A,"{""answer"": ""A""}",184581,5864,4982,20.064,600 bullets,2026-12-18T16:56:24+00:00
+online,229,393,ok,True,d. 12.2%,"{""answer"": ""D""}",167642,16415,14297,60.2,602 bullets,2026-12-18T16:58:02+00:00
+online,230,37,ok,True,a,"{""answer"": ""A""}",163016,2287,1959,14.119,603 bullets,2026-12-18T16:58:25+00:00
+online,231,55,ok,False,"The analysis script failed due to an attribute error (applymap no longer exists in pandas). No output was generated, so the 50th qualifying turn number cannot be determined.","{""answer"": ""D""}",254710,9681,6879,48.626,605 bullets,2026-12-18T16:59:34+00:00
+online,232,61,ok,True,C,"{""answer"": ""C""}",256707,7311,4858,42.905,607 bullets,2026-12-18T17:00:32+00:00
+online,233,384,ok,False,b,"{""answer"": ""A""}",173214,6539,3923,25.027,609 bullets,2026-12-18T17:01:25+00:00
+online,234,51,ok,True,"B. 52,246","{""answer"": ""B""}",172926,4113,2487,22.947,610 bullets,2026-12-18T17:02:05+00:00
+online,235,92,ok,False,"Operating Scenario: N/A, Sculpted DSCR: N/A due to execution error.","{""answer"": ""OS 6, 1.625""}",311185,24091,12960,85.229,611 bullets,2026-12-18T17:04:33+00:00
+online,236,13,ok,True,c,"{""answer"": ""C""}",166315,2077,1505,11.515,612 bullets,2026-12-18T17:04:54+00:00
+online,237,371,ok,True,c,"{""answer"": ""C""}",166590,4657,3711,25.815,614 bullets,2026-12-18T17:05:31+00:00
+online,238,94,ok,True,C,"{""answer"": ""C""}",266168,36134,33235,150.567,615 bullets,2026-12-18T17:08:49+00:00
+online,239,449,ok,True,c,"{""answer"": ""C""}",178342,17336,12980,31.091,618 bullets,2026-12-18T17:10:34+00:00
+online,240,172,ok,True,D,"{""answer"": ""D""}",172866,9956,8735,28.293,619 bullets,2026-12-18T17:11:36+00:00
+online,241,255,ok,False,b,"{""answer"": ""A""}",274099,36986,24520,125.53,620 bullets,2026-12-18T17:15:22+00:00
+online,242,405,ok,True,EOMONTH,"{""answer"": ""EOMONTH""}",167938,3090,2532,16.955,621 bullets,2026-12-18T17:15:49+00:00
+online,243,1,ok,True,D,"{""answer"": ""D""}",186039,6085,4752,26.764,622 bullets,2026-12-18T17:16:32+00:00
+online,244,178,ok,True,D,"{""answer"": ""D""}",174453,5418,3888,28.917,623 bullets,2026-12-18T17:17:14+00:00
+online,245,363,ok,True,c,"{""answer"": ""C""}",169640,3020,2195,15.709,624 bullets,2026-12-18T17:17:39+00:00
+online,246,432,ok,True,POWER,"{""answer"": ""POWER""}",169113,2548,2095,13.836,625 bullets,2026-12-18T17:18:01+00:00
+online,247,392,ok,True,"a. 820,296","{""answer"": ""A""}",172644,9672,8274,22.266,626 bullets,2026-12-18T17:19:01+00:00
+online,248,237,ok,True,D,"{""answer"": ""D""}",199252,6714,5847,30.0,627 bullets,2026-12-18T17:19:47+00:00
+online,249,30,ok,True,a,"{""answer"": ""A""}",169773,1919,1437,13.354,628 bullets,2026-12-18T17:20:08+00:00
+online,250,210,ok,True,I,"{""answer"": ""I""}",178471,7156,5985,34.804,628 bullets,2026-12-18T17:20:59+00:00
+online,251,95,ok,True,I,"{""answer"": ""I""}",180056,8956,7552,36.059,630 bullets,2026-12-18T17:22:02+00:00
+online,252,204,ok,False,"$592,000","{""answer"": ""640,121""}",204997,19806,13494,54.694,633 bullets,2026-12-18T17:23:55+00:00
+online,253,402,ok,True,RIGHT,"{""answer"": ""RIGHT""}",170996,2245,1857,15.321,634 bullets,2026-12-18T17:24:19+00:00
+online,254,425,ok,True,INT,"{""answer"": ""INT""}",171639,4338,3473,24.369,635 bullets,2026-12-18T17:24:53+00:00
+online,255,176,ok,True,H,"{""answer"": ""H""}",177706,7936,6189,37.929,637 bullets,2026-12-18T17:25:46+00:00
+online,256,202,ok,False,E,"{""answer"": ""D""}",298485,14744,9895,59.241,638 bullets,2026-12-18T17:27:23+00:00
+online,257,243,ok,True,C,"{""answer"": ""C""}",308555,16166,10286,60.078,641 bullets,2026-12-18T17:29:01+00:00
+online,258,159,ok,True,H. 11:46 p.m.,"{""answer"": ""H""}",186450,6097,3935,30.658,643 bullets,2026-12-18T17:29:48+00:00
+online,259,273,ok,True,b. $782.60,"{""answer"": ""B""}",278395,17304,13444,66.174,645 bullets,2026-12-18T17:31:41+00:00
+online,260,27,ok,True,d,"{""answer"": ""D""}",174895,3349,2320,17.106,646 bullets,2026-12-18T17:32:11+00:00
+online,261,209,ok,True,F,"{""answer"": ""F""}",182928,9653,8081,45.088,647 bullets,2026-12-18T17:33:34+00:00
+online,262,335,ok,False,40,"{""answer"": ""B""}",177092,7808,6965,21.785,648 bullets,2026-12-18T17:34:33+00:00
+online,263,242,ok,False,D,"{""answer"": ""B""}",308773,13975,9789,68.515,649 bullets,2026-12-18T17:36:11+00:00
+online,264,324,ok,True,d,"{""answer"": ""D""}",177534,2596,1898,18.023,650 bullets,2026-12-18T17:36:41+00:00
+online,265,196,ok,True,E,"{""answer"": ""E""}",198306,6522,4344,26.418,651 bullets,2026-12-18T17:37:30+00:00
+online,266,222,ok,False,D,"{""answer"": ""F""}",280696,11070,8551,60.503,653 bullets,2026-12-18T17:38:55+00:00
+online,267,26,ok,True,b,"{""answer"": ""B""}",176521,4825,4110,24.74,654 bullets,2026-12-18T17:39:32+00:00
+online,268,426,ok,True,LN,"{""answer"": ""LN""}",176129,2675,2234,17.951,655 bullets,2026-12-18T17:39:59+00:00
+online,269,343,ok,False,b,"{""answer"": ""A""}",184945,5237,2443,20.462,658 bullets,2026-12-18T17:40:41+00:00
+online,270,438,ok,True,FV,"{""answer"": ""FV""}",177361,2299,1850,15.295,659 bullets,2026-12-18T17:41:07+00:00
+online,271,340,ok,True,b,"{""answer"": ""B""}",281089,9194,5311,44.606,662 bullets,2026-12-18T17:42:21+00:00
+online,272,104,ok,False,7 / RIBER / BARER / 14,"{""answer"": ""{'Q': 2, '# of words': 8, 'Xth word': 'RARER', 'Highest Word': 'BARER', 'Highest Score': 14}""}",283393,23165,19017,68.114,662 bullets,2026-12-18T17:45:02+00:00
+online,273,203,ok,True,"2,3,4a","{""answer"": ""2,3,4a""}",307911,19851,13452,46.157,663 bullets,2026-12-18T17:48:25+00:00
+online,274,157,ok,False,C,"{""answer"": ""E""}",289491,37781,33419,109.419,664 bullets,2026-12-18T17:51:57+00:00
+online,275,221,ok,False,D,"{""answer"": ""C""}",196833,10791,7299,49.837,665 bullets,2026-12-18T17:53:19+00:00
+online,276,114,ok,False,249 / SCARED / DAZERS / 32,"{""answer"": ""{'Q': 12, '# of words': 249, 'Xth word': 'SCARED', 'Highest Word': 'ZERDAS', 'Highest Score': 37}""}",189471,13732,11889,56.235,665 bullets,2026-12-18T17:54:53+00:00
+online,277,42,ok,False,B,"{""answer"": ""C""}",299881,9426,6623,45.549,666 bullets,2026-12-18T17:56:08+00:00
+online,278,227,ok,True,B,"{""answer"": ""B""}",194359,4651,3574,15.135,667 bullets,2026-12-18T17:56:42+00:00
+online,279,8,ok,False,A,"{""answer"": ""D""}",200134,22535,19593,62.413,669 bullets,2026-12-18T17:58:47+00:00
+online,280,269,ok,True,b,"{""answer"": ""B""}",192018,6831,5157,22.078,669 bullets,2026-12-18T17:59:34+00:00
+online,281,7,ok,True,H,"{""answer"": ""H""}",199157,6787,4959,28.334,671 bullets,2026-12-18T18:00:22+00:00
+online,282,65,ok,True,D,"{""answer"": ""D""}",194024,17743,14657,77.47,673 bullets,2026-12-18T18:02:17+00:00
+online,283,322,ok,True,"a. Kelly, Item 17","{""answer"": ""A""}",183461,2414,1872,15.694,673 bullets,2026-12-18T18:02:45+00:00
+online,284,89,ok,False,Error: data extraction failed.,"{""answer"": ""52481 k""}",327042,13225,6561,44.105,674 bullets,2026-12-18T18:04:16+00:00
+online,285,447,ok,True,b,"{""answer"": ""B""}",190789,7638,6169,37.339,675 bullets,2026-12-18T18:05:15+00:00
+online,286,185,ok,True,B,"{""answer"": ""B""}",200794,10166,8384,26.659,675 bullets,2026-12-18T18:06:25+00:00
+online,287,303,ok,True,b,"{""answer"": ""B""}",185832,7519,5829,43.179,676 bullets,2026-12-18T18:07:25+00:00
+online,288,429,ok,True,MROUND,"{""answer"": ""MROUND""}",182287,4484,3520,25.917,678 bullets,2026-12-18T18:08:04+00:00
+online,289,416,ok,True,TRANSPOSE,"{""answer"": ""TRANSPOSE""}",182046,2336,1887,15.611,679 bullets,2026-12-18T18:08:31+00:00
+online,290,309,ok,True,b,"{""answer"": ""B""}",187073,8850,6945,31.959,681 bullets,2026-12-18T18:09:37+00:00
+online,291,320,ok,True,b,"{""answer"": ""B""}",185155,2839,2161,17.695,682 bullets,2026-12-18T18:10:05+00:00
+online,292,456,ok,False,c,"{""answer"": ""A""}",191027,7053,5856,41.498,683 bullets,2026-12-18T18:10:59+00:00
+online,293,141,ok,False,b,"{""answer"": ""A""}",193230,15855,13055,40.331,684 bullets,2026-12-18T18:12:41+00:00
+online,294,459,ok,True,d,"{""answer"": ""D""}",191615,7825,4509,57.18,684 bullets,2026-12-18T18:14:16+00:00
+online,295,127,ok,False,Unable to determine due to code error.,"{""answer"": ""Naissus""}",288950,6076,4268,34.076,686 bullets,2026-12-18T18:15:08+00:00
+online,296,354,ok,True,c,"{""answer"": ""C""}",184004,2525,1946,15.623,687 bullets,2026-12-18T18:15:35+00:00
+online,297,380,ok,False,c,"{""answer"": ""D""}",288335,9668,6838,47.744,689 bullets,2026-12-18T18:16:49+00:00
+online,298,305,ok,True,b,"{""answer"": ""B""}",281549,6091,4356,38.294,691 bullets,2026-12-18T18:17:42+00:00
+online,299,45,ok,False,F,"{""answer"": ""C""}",313310,22542,17186,90.311,693 bullets,2026-12-18T18:19:58+00:00
+online,300,108,ok,False,"14, INARM, ABRIM, 18","{""answer"": ""{'Q': 6, '# of words': 14, 'Xth word': 'INARM', 'Highest Word': 'ABRIM', 'Highest Score': 16}""}",196615,11664,9169,54.499,694 bullets,2026-12-18T18:21:20+00:00
+online,301,161,ok,False,28,"{""answer"": ""34""}",197275,3933,2215,20.22,696 bullets,2026-12-18T18:21:58+00:00
+online,302,387,ok,True,c,"{""answer"": ""C""}",190037,11664,10799,54.373,696 bullets,2026-12-18T18:23:11+00:00
+online,303,386,ok,True,c,"{""answer"": ""C""}",190227,7260,5709,37.376,698 bullets,2026-12-18T18:24:02+00:00
+online,304,6,ok,True,E,"{""answer"": ""E""}",204904,9579,8240,44.801,698 bullets,2026-12-18T18:25:01+00:00
+online,305,35,ok,True,c,"{""answer"": ""C""}",187107,3260,2622,17.586,699 bullets,2026-12-18T18:25:29+00:00
+online,306,34,ok,True,d,"{""answer"": ""D""}",187419,2627,1969,14.617,700 bullets,2026-12-18T18:25:55+00:00
+online,307,223,ok,False,B,"{""answer"": ""D""}",204918,8788,6026,31.256,701 bullets,2026-12-18T18:26:56+00:00
+online,308,64,ok,True,A,"{""answer"": ""A""}",200173,9346,6811,37.476,702 bullets,2026-12-18T18:28:02+00:00
+online,309,181,ok,False,987.91,"{""answer"": ""$983.01m""}",194941,32321,29923,127.121,704 bullets,2026-12-18T18:30:57+00:00
+online,310,366,ok,True,c,"{""answer"": ""C""}",188485,3048,2489,19.796,705 bullets,2026-12-18T18:31:28+00:00
+online,311,267,ok,True,"d. $7,114,000","{""answer"": ""D""}",199957,10072,8125,46.744,706 bullets,2026-12-18T18:32:33+00:00
+online,312,158,ok,True,F,"{""answer"": ""F""}",202919,12554,10312,54.023,707 bullets,2026-12-18T18:33:55+00:00
+online,313,388,ok,True,d. 47.8%,"{""answer"": ""D""}",193035,7960,6355,23.933,707 bullets,2026-12-18T18:34:47+00:00
+online,314,266,ok,True,c,"{""answer"": ""C""}",199352,5373,4110,21.79,709 bullets,2026-12-18T18:35:25+00:00
+online,315,376,ok,True,c,"{""answer"": ""C""}",190010,4886,3846,19.17,710 bullets,2026-12-18T18:36:01+00:00
+online,316,294,ok,False,b,"{""answer"": ""A""}",305341,19826,12142,60.09,714 bullets,2026-12-18T18:38:09+00:00
+online,317,23,ok,True,c,"{""answer"": ""C""}",191566,3224,2371,20.235,715 bullets,2026-12-18T18:38:39+00:00
+online,318,179,ok,True,H,"{""answer"": ""H""}",197106,8473,7245,41.57,716 bullets,2026-12-18T18:39:32+00:00
+online,319,167,ok,True,b) 598.3m,"{""answer"": ""b""}",193643,4830,3925,21.384,717 bullets,2026-12-18T18:40:08+00:00
+online,320,41,ok,False,D,"{""answer"": ""C""}",317129,10007,7511,55.389,719 bullets,2026-12-18T18:41:22+00:00
+online,321,311,ok,False,d,"{""answer"": ""C""}",195082,4954,4011,28.542,720 bullets,2026-12-18T18:42:02+00:00
+online,322,444,ok,True,XIRR,"{""answer"": ""XIRR""}",192808,2358,1960,14.82,720 bullets,2026-12-18T18:42:26+00:00
+online,323,112,ok,False,6 / DECLAIM / CAMELID / 36,"{""answer"": ""{'Q': 10, '# of words': 6, 'Xth word': 'DECLAIM', 'Highest Word': 'CLAIMED', 'Highest Score': 21}""}",208328,13509,5632,32.228,722 bullets,2026-12-19T00:11:04+00:00
+online,324,301,ok,True,b,"{""answer"": ""B""}",196742,6597,5094,30.648,723 bullets,2026-12-19T00:11:51+00:00
+online,325,151,ok,False,c,"{""answer"": ""A""}",327427,29113,9058,99.876,724 bullets,2026-12-19T00:14:21+00:00
+online,326,53,ok,True,I,"{""answer"": ""I""}",199748,8372,6891,32.426,726 bullets,2026-12-19T00:15:10+00:00

@@ -1,0 +1,467 @@
+phase,position,sample_id,status,correct,prediction,gold,input_tokens,output_tokens,reasoning_tokens,adaptation_s,memory_size,time
+train,1,90,ok,False,Not determined from the output provided.,"{""answer"": ""16074 k""}",16210,5781,4074,12.657,1 memories,2026-12-18T06:26:36+00:00
+train,2,214,ok,True,H,"{""answer"": ""H""}",13109,7024,4499,7.257,2 memories,2026-12-18T06:27:24+00:00
+train,3,21,ok,True,d,"{""answer"": ""D""}",9067,838,608,4.178,3 memories,2026-12-18T06:27:38+00:00
+train,4,0,ok,True,D,"{""answer"": ""D""}",17495,1716,1038,2.822,4 memories,2026-12-18T06:27:55+00:00
+train,5,314,ok,True,a,"{""answer"": ""A""}",27005,4354,3009,6.72,5 memories,2026-12-18T06:28:33+00:00
+train,6,138,ok,False,d,"{""answer"": ""B""}",22606,6864,4391,13.856,6 memories,2026-12-18T06:29:27+00:00
+train,7,170,ok,True,a) 2.2m,"{""answer"": ""a""}",14206,4018,2674,8.977,7 memories,2026-12-18T06:30:03+00:00
+train,8,136,ok,True,14,"{""answer"": ""14""}",21673,4136,2629,5.069,8 memories,2026-12-18T06:30:35+00:00
+train,9,334,ok,True,b,"{""answer"": ""B""}",13122,1750,1075,4.558,9 memories,2026-12-18T06:30:55+00:00
+train,10,225,ok,False,14975000000,"{""answer"": ""12765813502""}",24970,7646,4128,10.087,10 memories,2026-12-18T06:31:53+00:00
+train,11,348,ok,True,a,"{""answer"": ""A""}",12758,531,333,3.619,11 memories,2026-12-18T06:32:06+00:00
+train,12,16,ok,True,c,"{""answer"": ""C""}",12488,1004,831,6.482,12 memories,2026-12-18T06:32:21+00:00
+train,13,440,ok,True,IRR,"{""answer"": ""IRR""}",8672,842,619,5.102,13 memories,2026-12-18T06:32:36+00:00
+train,14,166,ok,False,Error: code execution failed,"{""answer"": ""42""}",20689,5410,3996,5.989,14 memories,2026-12-18T06:33:17+00:00
+train,15,146,ok,True,d,"{""answer"": ""D""}",27607,3528,1811,7.239,15 memories,2026-12-18T06:33:44+00:00
+train,16,264,ok,True,f,"{""answer"": ""F""}",22285,1732,1146,4.936,16 memories,2026-12-18T06:34:05+00:00
+train,17,9,ok,False,D,"{""answer"": ""A""}",29667,8682,4151,22.399,17 memories,2026-12-18T06:35:12+00:00
+train,18,427,ok,True,LOG,"{""answer"": ""LOG""}",4942,866,657,5.941,18 memories,2026-12-18T06:35:27+00:00
+train,19,117,ok,False,Code failed due to inability to parse letter points; answers cannot be provided.,"{""answer"": ""{'Q': 15, '# of words': 47, 'Xth word': 'HINTS', 'Highest Word': 'INFIX', 'Highest Score': 32}""}",21860,5989,3966,9.275,19 memories,2026-12-18T06:36:19+00:00
+train,20,131,ok,False,6856,"{""answer"": ""98862""}",21669,3830,2361,18.368,20 memories,2026-12-18T06:36:52+00:00
+train,21,57,ok,False,B,"{""answer"": ""G""}",18440,5061,3549,7.01,21 memories,2026-12-18T06:37:31+00:00
+train,22,463,ok,False,d,"{""answer"": ""B""}",18735,3377,2312,11.087,22 memories,2026-12-18T06:38:00+00:00
+train,23,163,ok,False,C,"{""answer"": ""D""}",26050,12943,9936,21.967,23 memories,2026-12-18T06:39:25+00:00
+train,24,145,ok,False,b,"{""answer"": ""C""}",20952,9562,7126,6.809,24 memories,2026-12-18T06:40:28+00:00
+train,25,71,ok,False,I,"{""answer"": ""E""}",36343,7776,3728,7.491,25 memories,2026-12-18T06:41:25+00:00
+train,26,191,ok,False,B,"{""answer"": ""F""}",44090,12085,3668,12.558,26 memories,2026-12-18T06:42:43+00:00
+train,27,338,ok,False,d,"{""answer"": ""A""}",15697,6516,4574,22.881,27 memories,2026-12-18T06:43:37+00:00
+train,28,200,ok,True,H,"{""answer"": ""H""}",40146,4863,3631,5.417,28 memories,2026-12-18T06:44:14+00:00
+train,29,231,ok,True,E,"{""answer"": ""E""}",41649,6536,2790,7.014,29 memories,2026-12-18T06:45:04+00:00
+train,30,441,ok,True,MIRR,"{""answer"": ""MIRR""}",5824,706,517,3.974,30 memories,2026-12-18T06:45:17+00:00
+train,31,72,ok,False,E,"{""answer"": ""C""}",43817,3669,2249,9.96,31 memories,2026-12-18T06:45:49+00:00
+train,32,291,ok,False,c,"{""answer"": ""F""}",20004,6823,2933,10.785,32 memories,2026-12-18T06:46:35+00:00
+train,33,410,ok,True,GETPIVOTDATA,"{""answer"": ""GETPIVOTDATA""}",3220,886,695,4.926,33 memories,2026-12-18T06:46:48+00:00
+train,34,277,ok,True,b,"{""answer"": ""B""}",29150,5639,3638,6.508,34 memories,2026-12-18T06:47:27+00:00
+train,35,70,ok,False,ANALYSIS FAILED,"{""answer"": ""EZTI""}",22508,4770,2762,9.056,35 memories,2026-12-18T06:48:03+00:00
+train,36,396,ok,True,CONCATENATE,"{""answer"": ""CONCATENATE""}",2170,719,514,3.712,36 memories,2026-12-18T06:48:14+00:00
+train,37,290,ok,False,c,"{""answer"": ""B""}",27340,7114,3278,13.991,37 memories,2026-12-18T06:49:02+00:00
+train,38,79,ok,False,Execution error; date not found.,"{""answer"": ""30 Sep 2024""}",46770,6652,5405,6.032,38 memories,2026-12-18T06:49:53+00:00
+train,39,389,ok,True,c,"{""answer"": ""C""}",30979,5898,3617,7.407,39 memories,2026-12-18T06:50:34+00:00
+train,40,326,ok,True,c,"{""answer"": ""C""}",20762,905,486,3.398,40 memories,2026-12-18T06:50:49+00:00
+train,41,401,ok,False,SUBSTITUTE,"{""answer"": ""REPLACE""}",1851,1261,667,7.121,41 memories,2026-12-18T06:51:06+00:00
+train,42,110,ok,False,"9, CANERS, ARCSEC, 99","{""answer"": ""{'Q': 8, '# of words': 9, 'Xth word': 'CANERS', 'Highest Word': 'ARCSEC', 'Highest Score': 17}""}",17830,4006,2202,9.905,42 memories,2026-12-18T06:51:44+00:00
+train,43,411,ok,True,HLOOKUP,"{""answer"": ""HLOOKUP""}",2285,774,559,4.047,43 memories,2026-12-18T06:52:00+00:00
+train,44,316,ok,True,b.13,"{""answer"": ""B""}",35098,2726,1271,5.273,44 memories,2026-12-18T06:52:23+00:00
+train,45,88,ok,False,Script execution error; cannot determine.,"{""answer"": ""42695 k""}",45364,4522,2598,11.454,45 memories,2026-12-18T06:53:00+00:00
+train,46,47,ok,False,A,"{""answer"": ""C""}",40454,7750,4709,11.995,46 memories,2026-12-18T06:53:50+00:00
+train,47,139,ok,False,d,"{""answer"": ""A""}",29109,9391,6317,10.515,47 memories,2026-12-18T06:54:51+00:00
+train,48,280,ok,True,d,"{""answer"": ""D""}",27036,3983,1294,6.682,48 memories,2026-12-18T06:55:18+00:00
+train,49,102,ok,True,"$513,000","{""answer"": ""$513,000""}",36550,20821,18023,5.376,49 memories,2026-12-18T06:57:18+00:00
+train,50,349,ok,True,d,"{""answer"": ""D""}",2562,2533,2175,7.994,50 memories,2026-12-18T06:57:41+00:00
+train,51,109,ok,False,"7, RECANTS, CANTERS, 16","{""answer"": ""{'Q': 7, '# of words': 7, 'Xth word': 'RECANTS', 'Highest Word': 'CANTERS', 'Highest Score': 16}""}",20561,3388,1908,4.675,51 memories,2026-12-18T06:58:16+00:00
+train,52,412,ok,True,INDEX,"{""answer"": ""INDEX""}",1882,891,707,5.595,52 memories,2026-12-18T06:58:29+00:00
+train,53,156,ok,False,E. 340,"{""answer"": ""I""}",33014,36106,34333,31.434,53 memories,2026-12-18T07:01:40+00:00
+train,54,346,ok,True,b,"{""answer"": ""B""}",7595,7080,6721,26.273,54 memories,2026-12-18T07:02:32+00:00
+train,55,344,ok,True,b,"{""answer"": ""B""}",32994,7756,5595,6.339,55 memories,2026-12-18T07:03:23+00:00
+train,56,377,ok,True,a,"{""answer"": ""A""}",2313,684,477,3.704,56 memories,2026-12-18T07:03:34+00:00
+train,57,52,ok,False,G,"{""answer"": ""F""}",22332,3435,2612,14.871,57 memories,2026-12-18T07:04:02+00:00
+train,58,123,ok,True,F,"{""answer"": ""F""}",25764,2183,1421,9.27,58 memories,2026-12-18T07:04:25+00:00
+train,59,155,ok,False,"c. $6,820,000","{""answer"": ""B""}",40995,7185,3541,16.754,59 memories,2026-12-18T07:05:14+00:00
+train,60,342,ok,False,a,"{""answer"": ""C""}",34880,3148,1862,11.499,60 memories,2026-12-18T07:05:39+00:00
+train,61,270,ok,True,b,"{""answer"": ""B""}",32564,4937,3084,5.827,61 memories,2026-12-18T07:06:15+00:00
+train,62,333,ok,True,a,"{""answer"": ""A""}",7341,1165,553,3.593,62 memories,2026-12-18T07:06:30+00:00
+train,63,408,ok,True,WORKDAY,"{""answer"": ""WORKDAY""}",1831,864,635,4.527,63 memories,2026-12-18T07:06:42+00:00
+train,64,147,ok,False,b,"{""answer"": ""F""}",40006,4198,2694,9.004,64 memories,2026-12-18T07:07:15+00:00
+train,65,69,ok,True,4,"{""answer"": ""4""}",21348,2037,708,4.222,65 memories,2026-12-18T07:07:34+00:00
+train,66,336,ok,True,a,"{""answer"": ""A""}",25672,2473,1841,5.069,66 memories,2026-12-18T07:07:56+00:00
+train,67,458,ok,False,b,"{""answer"": ""C""}",27898,13072,10805,31.826,67 memories,2026-12-18T07:09:19+00:00
+train,68,31,ok,True,c,"{""answer"": ""C""}",13005,686,538,3.927,68 memories,2026-12-18T07:09:30+00:00
+train,69,164,ok,False,A,"{""answer"": ""C""}",35159,14160,11608,10.37,69 memories,2026-12-18T07:10:49+00:00
+train,70,365,ok,True,d,"{""answer"": ""D""}",2257,916,582,4.843,70 memories,2026-12-18T07:11:03+00:00
+train,71,448,ok,False,d,"{""answer"": ""C""}",26993,4164,2244,10.281,71 memories,2026-12-18T07:11:35+00:00
+train,72,18,ok,True,c,"{""answer"": ""C""}",2016,601,468,4.07,72 memories,2026-12-18T07:11:46+00:00
+train,73,228,ok,True,A,"{""answer"": ""A""}",36663,4597,2765,5.607,73 memories,2026-12-18T07:12:20+00:00
+train,74,252,ok,True,c,"{""answer"": ""C""}",33945,10307,8521,4.704,74 memories,2026-12-18T07:13:20+00:00
+train,75,201,ok,True,"$2,957","{""answer"": ""2,957""}",38990,2775,1504,4.91,75 memories,2026-12-18T07:13:45+00:00
+train,76,259,ok,True,d,"{""answer"": ""D""}",35285,1475,834,5.965,76 memories,2026-12-18T07:14:02+00:00
+train,77,28,ok,True,c,"{""answer"": ""C""}",1984,486,312,2.821,77 memories,2026-12-18T07:14:14+00:00
+train,78,442,ok,True,PRICE,"{""answer"": ""PRICE""}",2224,680,435,4.223,78 memories,2026-12-18T07:14:25+00:00
+train,79,240,ok,False,A,"{""answer"": ""B""}",40247,7794,5128,8.741,79 memories,2026-12-18T07:15:12+00:00
+train,80,423,ok,True,FACT,"{""answer"": ""FACT""}",1848,526,351,3.302,80 memories,2026-12-18T07:15:21+00:00
+train,81,38,ok,True,d,"{""answer"": ""D""}",10112,1764,1050,5.301,81 memories,2026-12-18T07:15:37+00:00
+train,82,76,ok,False,"Unable to determine; the input shows ""Solve"" instead of a numeric value.","{""answer"": ""18217 k""}",38945,3476,1768,9.103,82 memories,2026-12-18T07:16:05+00:00
+train,83,369,ok,True,c,"{""answer"": ""C""}",3769,752,535,4.443,83 memories,2026-12-18T07:16:18+00:00
+train,84,154,ok,False,c,"{""answer"": ""B""}",34713,5427,3219,10.167,84 memories,2026-12-18T07:16:55+00:00
+train,85,128,ok,False,D,"{""answer"": ""H""}",28724,4742,3331,10.137,85 memories,2026-12-18T07:17:29+00:00
+train,86,261,ok,True,f,"{""answer"": ""F""}",23616,1942,1063,4.961,86 memories,2026-12-18T07:17:46+00:00
+train,87,283,ok,False,d,"{""answer"": ""A""}",30570,5975,2759,8.673,87 memories,2026-12-18T07:18:26+00:00
+train,88,282,ok,True,f,"{""answer"": ""F""}",28046,3465,1346,5.869,88 memories,2026-12-18T07:18:53+00:00
+train,89,78,ok,False,Analysis failed to locate Scenario 4 column and Equity IRR row; no value obtained.,"{""answer"": ""9.388%""}",37591,3716,2659,5.92,89 memories,2026-12-18T07:19:23+00:00
+train,90,462,ok,True,b,"{""answer"": ""B""}",23841,4903,850,3.859,90 memories,2026-12-18T07:19:57+00:00
+train,91,424,ok,False,MROUND,"{""answer"": ""FLOOR""}",1833,7994,7391,33.502,91 memories,2026-12-18T07:20:50+00:00
+train,92,279,ok,True,a,"{""answer"": ""A""}",32457,3637,1252,6.138,92 memories,2026-12-18T07:21:15+00:00
+train,93,148,ok,False,d,"{""answer"": ""F""}",33977,5506,3287,18.46,93 memories,2026-12-18T07:21:59+00:00
+train,94,186,ok,True,I,"{""answer"": ""I""}",40086,4646,3831,10.794,94 memories,2026-12-18T07:22:35+00:00
+train,95,318,ok,True,b,"{""answer"": ""B""}",42622,2680,1076,4.404,95 memories,2026-12-18T07:22:57+00:00
+train,96,49,ok,False,0,"{""answer"": ""4""}",30053,3534,1690,8.614,96 memories,2026-12-18T07:23:23+00:00
+train,97,284,ok,False,d,"{""answer"": ""B""}",49430,8218,2125,10.75,97 memories,2026-12-18T07:24:13+00:00
+train,98,358,ok,True,d,"{""answer"": ""D""}",1858,468,234,2.968,98 memories,2026-12-18T07:24:23+00:00
+train,99,59,ok,False,"Data parsing error: only 6 turns (3 games) processed, total 175. Cannot provide total for all 3000 games.","{""answer"": ""178052""}",19873,3175,1711,7.667,99 memories,2026-12-18T07:24:48+00:00
+train,100,249,ok,True,e,"{""answer"": ""E""}",33037,3681,2207,10.806,100 memories,2026-12-18T07:25:19+00:00
+train,101,295,ok,False,,"{""answer"": ""B""}",44898,26940,22233,21.235,101 memories,2026-12-18T07:27:35+00:00
+train,102,63,ok,True,I,"{""answer"": ""I""}",20168,3912,2466,8.43,102 memories,2026-12-18T07:28:01+00:00
+train,103,194,ok,False,C,"{""answer"": ""D""}",47384,6438,1975,4.755,103 memories,2026-12-18T07:28:38+00:00
+train,104,113,ok,False,"108, BASIC, SQUAB, 139","{""answer"": ""{'Q': 11, '# of words': 108, 'Xth word': 'BASIC', 'Highest Word': 'SQUAB', 'Highest Score': 36}""}",25111,4696,2571,10.794,104 memories,2026-12-18T07:29:16+00:00
+train,105,81,ok,False,Solve,"{""answer"": ""1.588""}",39823,3000,1806,6.467,105 memories,2026-12-18T07:29:39+00:00
+train,106,175,ok,True,E,"{""answer"": ""E""}",26605,1579,1041,5.174,106 memories,2026-12-18T07:29:57+00:00
+train,107,330,ok,True,c,"{""answer"": ""C""}",8579,1730,1122,7.718,107 memories,2026-12-18T07:30:20+00:00
+train,108,119,ok,True,Antioch,"{""answer"": ""Antioch""}",25363,1197,661,5.836,108 memories,2026-12-18T07:30:36+00:00
+train,109,367,ok,True,a,"{""answer"": ""A""}",25155,755,490,4.097,109 memories,2026-12-18T07:30:50+00:00
+train,110,414,ok,True,MATCH,"{""answer"": ""MATCH""}",2322,881,703,5.793,110 memories,2026-12-18T07:31:03+00:00
+train,111,124,ok,False,E,"{""answer"": ""G""}",24406,4661,3340,12.8,111 memories,2026-12-18T07:31:39+00:00
+train,112,418,ok,True,ABS,"{""answer"": ""ABS""}",2195,775,630,4.082,112 memories,2026-12-18T07:31:50+00:00
+train,113,120,ok,True,D,"{""answer"": ""D""}",23050,1375,614,3.749,113 memories,2026-12-18T07:32:05+00:00
+train,114,378,ok,True,c,"{""answer"": ""C""}",2042,1045,893,5.803,114 memories,2026-12-18T07:32:18+00:00
+train,115,118,ok,True,C,"{""answer"": ""C""}",22750,1432,817,4.361,115 memories,2026-12-18T07:32:33+00:00
+train,116,271,ok,True,e,"{""answer"": ""E""}",28563,4494,2573,6.649,116 memories,2026-12-18T07:33:06+00:00
+train,117,190,ok,False,B,"{""answer"": ""F""}",43644,5536,1717,7.515,117 memories,2026-12-18T07:33:39+00:00
+train,118,207,ok,True,E,"{""answer"": ""E""}",24372,3682,2969,3.834,118 memories,2026-12-18T07:34:04+00:00
+train,119,15,ok,True,a,"{""answer"": ""A""}",17737,645,416,3.557,119 memories,2026-12-18T07:34:15+00:00
+train,120,304,ok,True,a,"{""answer"": ""A""}",16782,2307,1386,4.082,120 memories,2026-12-18T07:34:35+00:00
+train,121,381,ok,False,c,"{""answer"": ""A""}",37333,3831,2008,9.573,121 memories,2026-12-18T07:35:02+00:00
+train,122,379,ok,True,c,"{""answer"": ""C""}",2845,921,443,3.079,122 memories,2026-12-18T07:35:15+00:00
+train,123,86,ok,False,N/A,"{""answer"": ""10.309%""}",36738,3048,1493,9.229,123 memories,2026-12-18T07:35:39+00:00
+train,124,142,ok,False,"b. $60,690","{""answer"": ""C""}",28238,5449,2204,10.233,124 memories,2026-12-18T07:36:15+00:00
+train,125,91,ok,False,Operating Scenario: 10   / Equity Investment Amount: 50000,"{""answer"": ""OS 4, 17236 k""}",42027,9907,5884,9.086,125 memories,2026-12-18T07:37:15+00:00
+train,126,399,ok,True,MID,"{""answer"": ""MID""}",2243,443,304,3.16,126 memories,2026-12-18T07:37:24+00:00
+train,127,307,ok,True,a,"{""answer"": ""A""}",19218,2512,1685,3.713,127 memories,2026-12-18T07:37:44+00:00
+train,128,246,ok,False,A,"{""answer"": ""D""}",30728,6477,4248,14.371,128 memories,2026-12-18T07:38:27+00:00
+train,129,276,ok,True,c,"{""answer"": ""C""}",24097,1959,1058,6.056,129 memories,2026-12-18T07:38:47+00:00
+train,130,253,ok,False,20633000,"{""answer"": ""B""}",33752,6438,4887,13.588,130 memories,2026-12-18T07:39:28+00:00
+train,131,433,ok,True,RANDBETWEEN,"{""answer"": ""RANDBETWEEN""}",2173,1143,885,3.875,131 memories,2026-12-18T07:39:43+00:00
+train,132,10,ok,False,D,"{""answer"": ""I""}",39212,12596,10240,20.313,132 memories,2026-12-18T07:40:57+00:00
+train,133,216,ok,True,2054,"{""answer"": ""2054""}",26397,2314,1630,5.006,133 memories,2026-12-18T07:41:17+00:00
+train,134,160,ok,True,B,"{""answer"": ""B""}",30327,4195,2474,11.619,134 memories,2026-12-18T07:41:52+00:00
+train,135,208,ok,True,D,"{""answer"": ""D""}",26261,1937,1409,8.065,135 memories,2026-12-18T07:42:12+00:00
+train,136,454,ok,True,b,"{""answer"": ""B""}",39625,4532,3126,6.969,136 memories,2026-12-18T07:42:42+00:00
+train,137,168,ok,True,a) 298.3m,"{""answer"": ""a""}",16906,1936,1135,5.955,137 memories,2026-12-18T07:43:00+00:00
+train,138,60,ok,False,0,"{""answer"": ""23""}",16965,3636,2082,6.307,138 memories,2026-12-18T07:43:25+00:00
+train,139,218,ok,True,A,"{""answer"": ""A""}",31463,4800,3595,9.085,139 memories,2026-12-18T07:43:58+00:00
+train,140,46,ok,True,D,"{""answer"": ""D""}",33228,13064,11588,8.761,140 memories,2026-12-18T07:45:11+00:00
+online,1,152,ok,False,d,"{""answer"": ""A""}",32085,4150,2341,4.527,141 memories,2026-12-18T07:45:43+00:00
+online,2,183,ok,False,576.49,"{""answer"": ""$575.83m""}",23831,5239,1995,6.044,142 memories,2026-12-18T07:46:16+00:00
+online,3,75,ok,False,N/A,"{""answer"": ""9.424%""}",43208,5277,2028,5.412,143 memories,2026-12-18T07:46:47+00:00
+online,4,383,ok,True,b,"{""answer"": ""B""}",31275,1877,1201,3.793,144 memories,2026-12-18T07:47:03+00:00
+online,5,50,ok,False,The analysis code failed due to an error; the net cash for 2027 could not be calculated.,"{""answer"": ""$5753961""}",40000,12018,6473,10.046,145 memories,2026-12-18T07:48:14+00:00
+online,6,11,ok,False,0,"{""answer"": ""1661626""}",35479,6833,3129,8.302,146 memories,2026-12-18T07:48:55+00:00
+online,7,254,ok,False,c,"{""answer"": ""D""}",29244,5763,4157,5.264,147 memories,2026-12-18T07:49:32+00:00
+online,8,195,ok,True,H,"{""answer"": ""H""}",27976,6330,5576,10.224,148 memories,2026-12-18T07:50:14+00:00
+online,9,80,ok,False,The equity investment amount is not provided in the output; it requires solving the model.,"{""answer"": ""16478 k""}",40428,2714,1736,8.021,149 memories,2026-12-18T07:50:42+00:00
+online,10,17,ok,True,d,"{""answer"": ""D""}",14011,944,768,5.21,150 memories,2026-12-18T07:50:54+00:00
+online,11,464,ok,True,d,"{""answer"": ""D""}",15175,2022,1384,6.572,151 memories,2026-12-18T07:51:12+00:00
+online,12,452,ok,False,a,"{""answer"": ""B""}",20882,3218,1233,4.398,152 memories,2026-12-18T07:51:35+00:00
+online,13,281,ok,True,f,"{""answer"": ""F""}",28613,4929,2481,3.996,153 memories,2026-12-18T07:52:04+00:00
+online,14,135,ok,False,7541,"{""answer"": ""113542""}",24170,2269,989,6.329,154 memories,2026-12-18T07:52:22+00:00
+online,15,263,ok,True,b,"{""answer"": ""B""}",28219,1778,1111,8.411,155 memories,2026-12-18T07:52:40+00:00
+online,16,226,ok,False,11744,"{""answer"": ""E""}",33034,9260,7023,9.953,156 memories,2026-12-18T07:53:37+00:00
+online,17,101,ok,True,F,"{""answer"": ""F""}",43754,17439,9192,32.966,157 memories,2026-12-18T07:55:15+00:00
+online,18,443,ok,True,RATE,"{""answer"": ""RATE""}",2166,519,323,3.358,158 memories,2026-12-18T07:55:24+00:00
+online,19,4,ok,True,H,"{""answer"": ""H""}",37998,2715,1550,5.406,159 memories,2026-12-18T07:55:44+00:00
+online,20,329,ok,True,a,"{""answer"": ""A""}",7582,1182,599,3.776,160 memories,2026-12-18T07:55:57+00:00
+online,21,298,ok,False,d,"{""answer"": ""B""}",34347,7133,4853,9.444,161 memories,2026-12-18T07:56:40+00:00
+online,22,300,ok,True,c,"{""answer"": ""C""}",15806,1439,755,4.931,162 memories,2026-12-18T07:56:54+00:00
+online,23,93,ok,False,Operating Scenario: N/A   / Purchase Price Amount: N/A,"{""answer"": ""OS 3, 67951 k""}",40697,7417,5778,12.264,163 memories,2026-12-18T07:57:41+00:00
+online,24,85,ok,False,Value not directly provided; need to solve model.,"{""answer"": ""1.493""}",37474,2466,1519,6.351,164 memories,2026-12-18T07:58:01+00:00
+online,25,287,ok,False,d,"{""answer"": ""C""}",37997,7496,4791,15.127,165 memories,2026-12-18T07:58:48+00:00
+online,26,126,ok,True,30,"{""answer"": ""30""}",22570,1059,628,4.955,166 memories,2026-12-18T07:59:01+00:00
+online,27,325,ok,True,c,"{""answer"": ""C""}",8659,1015,595,4.097,167 memories,2026-12-18T07:59:11+00:00
+online,28,289,ok,False,d,"{""answer"": ""F""}",30230,5285,3310,5.801,168 memories,2026-12-18T07:59:45+00:00
+online,29,184,ok,True,E,"{""answer"": ""E""}",39437,3207,2128,8.293,169 memories,2026-12-18T08:00:09+00:00
+online,30,150,ok,False,f,"{""answer"": ""E""}",32800,8495,7257,8.69,170 memories,2026-12-18T08:01:02+00:00
+online,31,315,ok,True,c,"{""answer"": ""C""}",39958,2633,1546,4.7,171 memories,2026-12-18T08:01:26+00:00
+online,32,390,ok,True,c,"{""answer"": ""C""}",38674,9693,3451,11.451,172 memories,2026-12-18T08:02:26+00:00
+online,33,327,ok,True,a,"{""answer"": ""A""}",8694,1041,417,3.073,173 memories,2026-12-18T08:02:37+00:00
+online,34,450,ok,True,c,"{""answer"": ""C""}",13916,3809,2903,5.395,174 memories,2026-12-18T08:03:04+00:00
+online,35,140,ok,False,d,"{""answer"": ""B""}",21021,7450,4506,12.529,175 memories,2026-12-18T08:03:53+00:00
+online,36,428,ok,True,MOD,"{""answer"": ""MOD""}",2153,605,415,4.646,176 memories,2026-12-18T08:04:03+00:00
+online,37,337,ok,True,"c. $772,000","{""answer"": ""C""}",22057,8142,6213,7.914,177 memories,2026-12-18T08:04:53+00:00
+online,38,288,ok,True,a,"{""answer"": ""A""}",39430,8012,5420,4.96,178 memories,2026-12-18T08:05:43+00:00
+online,39,374,ok,True,a,"{""answer"": ""A""}",2442,892,677,4.941,179 memories,2026-12-18T08:05:55+00:00
+online,40,247,ok,True,b,"{""answer"": ""B""}",29388,2294,1549,8.05,180 memories,2026-12-18T08:06:17+00:00
+online,41,134,ok,False,Execution failed,"{""answer"": ""98996""}",24556,3551,2266,11.215,181 memories,2026-12-18T08:06:49+00:00
+online,42,275,ok,True,d,"{""answer"": ""D""}",24774,3082,2449,7.857,182 memories,2026-12-18T08:07:22+00:00
+online,43,129,ok,False,C,"{""answer"": ""E""}",24906,3700,1703,13.036,183 memories,2026-12-18T08:08:02+00:00
+online,44,352,ok,True,a,"{""answer"": ""A""}",2687,1702,1352,5.776,184 memories,2026-12-18T08:08:21+00:00
+online,45,274,ok,True,c,"{""answer"": ""C""}",23011,2451,1619,8.863,185 memories,2026-12-18T08:08:48+00:00
+online,46,205,ok,False,C,"{""answer"": ""D""}",33764,5707,3380,9.379,186 memories,2026-12-18T08:09:33+00:00
+online,47,312,ok,True,c,"{""answer"": ""C""}",38993,1857,1085,9.222,187 memories,2026-12-18T08:09:54+00:00
+online,48,355,ok,True,d,"{""answer"": ""D""}",3921,2080,932,9.796,188 memories,2026-12-18T08:10:18+00:00
+online,49,286,ok,False,b,"{""answer"": ""E""}",33143,7280,4255,9.136,189 memories,2026-12-18T08:11:23+00:00
+online,50,74,ok,False,30 Jun 2026,"{""answer"": ""31 Dec 2029""}",37173,2695,1659,13.264,190 memories,2026-12-18T08:11:51+00:00
+online,51,189,ok,True,A,"{""answer"": ""A""}",38830,2088,1289,10.769,191 memories,2026-12-18T08:12:15+00:00
+online,52,415,ok,True,OFFSET,"{""answer"": ""OFFSET""}",1919,610,448,4.516,192 memories,2026-12-18T08:12:26+00:00
+online,53,406,ok,True,NETWORKDAYS,"{""answer"": ""NETWORKDAYS""}",1785,815,649,6.546,193 memories,2026-12-18T08:12:39+00:00
+online,54,357,ok,True,a,"{""answer"": ""A""}",2173,896,721,5.804,194 memories,2026-12-18T08:12:51+00:00
+online,55,220,ok,False,190790023,"{""answer"": ""E""}",32900,7510,6221,16.622,195 memories,2026-12-18T08:13:57+00:00
+online,56,238,ok,False,A,"{""answer"": ""D""}",38371,3269,1686,7.784,196 memories,2026-12-18T08:14:29+00:00
+online,57,368,ok,True,d,"{""answer"": ""D""}",2196,689,494,5.319,197 memories,2026-12-18T08:14:40+00:00
+online,58,48,ok,False,D,"{""answer"": ""B""}",36857,5871,2828,16.532,198 memories,2026-12-18T08:15:31+00:00
+online,59,244,ok,False,B,"{""answer"": ""C""}",39816,6081,3306,8.475,199 memories,2026-12-18T08:16:24+00:00
+online,60,174,ok,False,E,"{""answer"": ""F""}",21346,1826,981,8.783,200 memories,2026-12-18T08:16:45+00:00
+online,61,162,ok,False,H,"{""answer"": ""G""}",35240,8379,5755,5.609,201 memories,2026-12-18T08:17:50+00:00
+online,62,370,ok,False,d,"{""answer"": ""A""}",2222,1084,879,9.719,202 memories,2026-12-18T08:18:11+00:00
+online,63,149,ok,True,a,"{""answer"": ""A""}",34300,3671,1899,7.331,203 memories,2026-12-18T08:18:49+00:00
+online,64,211,ok,True,F,"{""answer"": ""F""}",24772,1951,1142,6.862,204 memories,2026-12-18T08:19:11+00:00
+online,65,43,ok,True,A,"{""answer"": ""A""}",32991,6936,5875,7.579,205 memories,2026-12-18T08:20:07+00:00
+online,66,106,ok,False,"7, LANNER, ALTERN, 9","{""answer"": ""{'Q': 4, '# of words': 7, 'Xth word': 'LANNER', 'Highest Word': 'ALTERN', 'Highest Score': 9}""}",25437,2462,969,7.006,206 memories,2026-12-18T08:20:36+00:00
+online,67,199,ok,True,B,"{""answer"": ""B""}",27280,3504,2812,4.799,207 memories,2026-12-18T08:21:05+00:00
+online,68,409,ok,True,YEARFRAC,"{""answer"": ""YEARFRAC""}",1786,385,246,3.425,208 memories,2026-12-18T08:21:14+00:00
+online,69,419,ok,True,CEILING,"{""answer"": ""CEILING""}",2163,772,563,5.953,209 memories,2026-12-18T08:21:26+00:00
+online,70,2,ok,True,I,"{""answer"": ""I""}",31031,1730,876,8.28,210 memories,2026-12-18T08:21:45+00:00
+online,71,404,ok,True,EDATE,"{""answer"": ""EDATE""}",1803,452,311,2.792,211 memories,2026-12-18T08:21:54+00:00
+online,72,361,ok,True,c,"{""answer"": ""C""}",29225,790,603,4.464,212 memories,2026-12-18T08:22:07+00:00
+online,73,180,ok,True,A,"{""answer"": ""A""}",23518,5458,3287,6.658,213 memories,2026-12-18T08:22:47+00:00
+online,74,177,ok,True,E,"{""answer"": ""E""}",21707,1122,535,4.865,214 memories,2026-12-18T08:23:01+00:00
+online,75,40,ok,False,,"{""answer"": ""C""}",14331,1490,645,5.148,215 memories,2026-12-18T08:23:15+00:00
+online,76,193,ok,False,C,"{""answer"": ""A""}",42391,6770,2033,6.926,216 memories,2026-12-18T08:24:04+00:00
+online,77,236,ok,False,94900000,"{""answer"": ""85300000""}",39412,6686,4109,5.152,217 memories,2026-12-18T08:24:54+00:00
+online,78,12,ok,False,297499,"{""answer"": ""323272""}",32449,3347,1475,7.961,218 memories,2026-12-18T08:25:21+00:00
+online,79,257,ok,False,b,"{""answer"": ""A""}",24884,8643,7108,10.031,219 memories,2026-12-18T08:26:25+00:00
+online,80,62,ok,False,I,"{""answer"": ""B""}",23809,3963,2705,12.446,220 memories,2026-12-18T08:26:59+00:00
+online,81,130,ok,False,Code execution failed; check sum not obtained.,"{""answer"": ""114284""}",25421,4024,2231,14.079,221 memories,2026-12-18T08:27:32+00:00
+online,82,116,ok,False,"115, FLAME, XYLEM, 36","{""answer"": ""{'Q': 14, '# of words': 115, 'Xth word': 'FLAME', 'Highest Word': 'XYLEM', 'Highest Score': 36}""}",27175,3056,1383,6.316,222 memories,2026-12-18T08:28:03+00:00
+online,83,461,ok,False,b,"{""answer"": ""A""}",13856,1438,592,3.665,223 memories,2026-12-18T08:28:19+00:00
+online,84,395,ok,True,a,"{""answer"": ""A""}",26345,3661,2252,6.341,224 memories,2026-12-18T08:28:48+00:00
+online,85,439,ok,True,IPMT,"{""answer"": ""IPMT""}",2220,554,371,3.913,225 memories,2026-12-18T08:28:59+00:00
+online,86,364,ok,True,d,"{""answer"": ""D""}",2265,504,335,3.935,226 memories,2026-12-18T08:29:09+00:00
+online,87,115,ok,True,82 STEEDS KESHES 24,"{""answer"": ""{'Q': 13, '# of words': 82, 'Xth word': 'STEEDS', 'Highest Word': 'KESHES', 'Highest Score': 24}""}",27001,2347,789,6.456,227 memories,2026-12-18T08:29:40+00:00
+online,88,3,ok,False,E,"{""answer"": ""A""}",31227,6728,4611,10.603,228 memories,2026-12-18T08:30:28+00:00
+online,89,465,ok,True,a,"{""answer"": ""A""}",10908,3184,2195,7.623,229 memories,2026-12-18T08:30:56+00:00
+online,90,308,ok,True,a,"{""answer"": ""A""}",23537,3101,1782,4.312,230 memories,2026-12-18T08:31:22+00:00
+online,91,24,ok,True,b,"{""answer"": ""B""}",2081,1252,976,3.362,231 memories,2026-12-18T08:31:36+00:00
+online,92,265,ok,True,a,"{""answer"": ""A""}",34688,12109,9136,14.757,232 memories,2026-12-18T08:32:50+00:00
+online,93,66,ok,True,F,"{""answer"": ""F""}",23050,2602,996,5.516,233 memories,2026-12-18T08:33:09+00:00
+online,94,302,ok,True,b,"{""answer"": ""B""}",13574,1498,688,3.702,234 memories,2026-12-18T08:33:25+00:00
+online,95,39,ok,True,b,"{""answer"": ""B""}",12871,1483,803,3.417,235 memories,2026-12-18T08:33:39+00:00
+online,96,437,ok,True,EFFECT,"{""answer"": ""EFFECT""}",2513,1316,1118,8.188,236 memories,2026-12-18T08:33:53+00:00
+online,97,83,ok,False,First repayment date not numeric or missing.,"{""answer"": ""31 Mar 2028""}",36112,2643,1884,7.026,237 memories,2026-12-18T08:34:15+00:00
+online,98,25,ok,False,b,"{""answer"": ""A""}",2238,4098,3889,8.055,238 memories,2026-12-18T08:34:43+00:00
+online,99,413,ok,True,INDIRECT,"{""answer"": ""INDIRECT""}",1758,523,381,3.01,239 memories,2026-12-18T08:34:53+00:00
+online,100,229,ok,False,D,"{""answer"": ""I""}",37450,7361,6123,7.479,240 memories,2026-12-18T08:35:37+00:00
+online,101,29,ok,True,d,"{""answer"": ""D""}",15130,575,390,3.157,241 memories,2026-12-18T08:35:47+00:00
+online,102,306,ok,False,b,"{""answer"": ""D""}",21313,2775,1164,12.081,242 memories,2026-12-18T08:36:12+00:00
+online,103,111,ok,False,"14, TANGI, AGING, 64","{""answer"": ""{'Q': 9, '# of words': 14, 'Xth word': 'TANGI', 'Highest Word': 'AGING', 'Highest Score': 12}""}",26574,2937,1056,8.187,243 memories,2026-12-18T08:36:40+00:00
+online,104,19,ok,True,d,"{""answer"": ""D""}",2377,1024,819,4.899,244 memories,2026-12-18T08:36:52+00:00
+online,105,341,ok,True,a,"{""answer"": ""A""}",37419,3858,3327,5.794,245 memories,2026-12-18T08:37:20+00:00
+online,106,356,ok,True,b,"{""answer"": ""B""}",1909,898,694,2.74,246 memories,2026-12-18T08:37:31+00:00
+online,107,435,ok,True,DB,"{""answer"": ""DB""}",2053,643,466,3.211,247 memories,2026-12-18T08:37:39+00:00
+online,108,105,ok,False,"20, ASSERT, MARSES, 15","{""answer"": ""{'Q': 3, '# of words': 20, 'Xth word': 'ASSERT', 'Highest Word': 'MARSES', 'Highest Score': 15}""}",26695,3348,1690,6.845,248 memories,2026-12-18T08:38:10+00:00
+online,109,188,ok,False,D,"{""answer"": ""E""}",25669,4190,2809,6.194,249 memories,2026-12-18T08:38:37+00:00
+online,110,54,ok,False,3,"{""answer"": ""B""}",16269,3165,2505,5.889,250 memories,2026-12-18T08:39:00+00:00
+online,111,235,ok,False,159008742,"{""answer"": ""241449527""}",39095,4208,2044,6.032,251 memories,2026-12-18T08:39:27+00:00
+online,112,97,ok,True,A,"{""answer"": ""A""}",36945,8621,6210,17.916,252 memories,2026-12-18T08:40:18+00:00
+online,113,192,ok,False,H,"{""answer"": ""G""}",49612,8460,3991,7.784,253 memories,2026-12-18T08:41:07+00:00
+online,114,206,ok,True,D,"{""answer"": ""D""}",31729,2391,1495,4.965,254 memories,2026-12-18T08:41:25+00:00
+online,115,122,ok,True,Ani,"{""answer"": ""Ani""}",25008,1784,913,4.475,255 memories,2026-12-18T08:41:41+00:00
+online,116,362,ok,True,d,"{""answer"": ""D""}",30132,636,426,4.237,256 memories,2026-12-18T08:41:53+00:00
+online,117,457,ok,False,b,"{""answer"": ""A""}",25828,4746,2315,4.663,257 memories,2026-12-18T08:42:25+00:00
+online,118,14,ok,True,d,"{""answer"": ""D""}",2050,557,340,3.022,258 memories,2026-12-18T08:42:34+00:00
+online,119,382,ok,False,b,"{""answer"": ""A""}",31246,4292,2009,5.732,259 memories,2026-12-18T08:43:04+00:00
+online,120,347,ok,True,b. $5.00,"{""answer"": ""B""}",8015,1608,1161,6.059,260 memories,2026-12-18T08:43:18+00:00
+online,121,241,ok,False,F,"{""answer"": ""A""}",42671,5246,3220,8.354,261 memories,2026-12-18T08:43:52+00:00
+online,122,268,ok,False,a,"{""answer"": ""C""}",34781,19147,17139,8.543,262 memories,2026-12-18T08:45:23+00:00
+online,123,359,ok,True,c,"{""answer"": ""C""}",1998,1096,916,5.833,263 memories,2026-12-18T08:45:35+00:00
+online,124,251,ok,True,a,"{""answer"": ""A""}",25249,3627,2260,6.039,264 memories,2026-12-18T08:45:59+00:00
+online,125,5,ok,True,C,"{""answer"": ""C""}",29292,2512,1591,6.339,265 memories,2026-12-18T08:46:19+00:00
+online,126,328,ok,True,c,"{""answer"": ""C""}",9235,1005,510,3.014,266 memories,2026-12-18T08:46:30+00:00
+online,127,397,ok,True,LEFT,"{""answer"": ""LEFT""}",2112,512,377,2.699,267 memories,2026-12-18T08:46:38+00:00
+online,128,446,ok,True,b,"{""answer"": ""B""}",23853,6272,3389,6.064,268 memories,2026-12-18T08:47:18+00:00
+online,129,398,ok,True,LEN,"{""answer"": ""LEN""}",1928,748,534,4.152,269 memories,2026-12-18T08:47:28+00:00
+online,130,293,ok,False,c,"{""answer"": ""D""}",27436,6312,4470,11.284,270 memories,2026-12-18T08:48:08+00:00
+online,131,422,ok,True,EXP,"{""answer"": ""EXP""}",1722,452,313,2.833,271 memories,2026-12-18T08:48:17+00:00
+online,132,248,ok,True,"d. $620,475","{""answer"": ""D""}",25046,2901,2012,8.103,272 memories,2026-12-18T08:48:39+00:00
+online,133,84,ok,False,12.345%,"{""answer"": ""9.088%""}",40997,7447,4091,11.028,273 memories,2026-12-18T08:49:24+00:00
+online,134,20,ok,True,c,"{""answer"": ""C""}",2329,673,420,3.684,274 memories,2026-12-18T08:49:34+00:00
+online,135,36,ok,True,d,"{""answer"": ""D""}",2037,838,655,4.068,275 memories,2026-12-18T08:49:43+00:00
+online,136,144,ok,True,c,"{""answer"": ""C""}",28295,6511,3949,7.379,276 memories,2026-12-18T08:50:21+00:00
+online,137,403,ok,True,TRIM,"{""answer"": ""TRIM""}",2727,590,388,3.827,277 memories,2026-12-18T08:50:31+00:00
+online,138,212,ok,True,C,"{""answer"": ""C""}",21481,1227,797,5.169,278 memories,2026-12-18T08:50:45+00:00
+online,139,292,ok,False,c,"{""answer"": ""F""}",39374,6583,3741,11.597,279 memories,2026-12-18T08:51:28+00:00
+online,140,321,ok,True,a,"{""answer"": ""A""}",8615,808,283,3.984,280 memories,2026-12-18T08:51:39+00:00
+online,141,394,ok,True,b. 930343,"{""answer"": ""B""}",24759,1728,828,4.355,281 memories,2026-12-18T08:51:55+00:00
+online,142,173,ok,True,I,"{""answer"": ""I""}",22119,8064,7168,8.964,282 memories,2026-12-18T08:52:40+00:00
+online,143,373,ok,True,b,"{""answer"": ""B""}",1983,724,361,4.038,283 memories,2026-12-18T08:52:50+00:00
+online,144,345,ok,True,c,"{""answer"": ""C""}",18586,1117,787,4.472,284 memories,2026-12-18T08:53:03+00:00
+online,145,103,ok,False,"7, ALIBI, BIALY, 21","{""answer"": ""{'Q': 1, '# of words': 7, 'Xth word': 'ALIBI', 'Highest Word': 'BIALY', 'Highest Score': 21}""}",23324,2605,1017,5.901,285 memories,2026-12-18T08:53:27+00:00
+online,146,224,ok,False,D,"{""answer"": ""14978914492""}",36752,5685,3042,5.689,286 memories,2026-12-18T08:54:03+00:00
+online,147,215,ok,True,1345868,"{""answer"": ""1345868""}",19220,2638,1216,5.344,287 memories,2026-12-18T08:54:24+00:00
+online,148,73,ok,False,E,"{""answer"": ""D""}",38882,3144,1981,7.07,288 memories,2026-12-18T08:54:50+00:00
+online,149,313,ok,True,d,"{""answer"": ""D""}",43210,2966,1912,9.777,289 memories,2026-12-18T08:55:14+00:00
+online,150,96,ok,True,B,"{""answer"": ""B""}",36526,6839,4820,4.867,290 memories,2026-12-18T08:55:57+00:00
+online,151,133,ok,False,6808,"{""answer"": ""100376""}",25388,2720,1386,4.754,291 memories,2026-12-18T08:56:18+00:00
+online,152,132,ok,True,Chalcedon,"{""answer"": ""Chalcedon""}",24504,1990,946,3.528,292 memories,2026-12-18T08:56:35+00:00
+online,153,98,ok,True,I,"{""answer"": ""I""}",36085,6173,4850,14.429,293 memories,2026-12-18T08:57:14+00:00
+online,154,99,ok,False,H,"{""answer"": ""E""}",36134,17047,14810,9.792,294 memories,2026-12-18T08:58:47+00:00
+online,155,258,ok,True,b,"{""answer"": ""B""}",28133,1162,490,5.147,295 memories,2026-12-18T08:59:02+00:00
+online,156,339,ok,True,b,"{""answer"": ""B""}",24528,4649,3372,4.111,296 memories,2026-12-18T08:59:32+00:00
+online,157,391,ok,True,a,"{""answer"": ""A""}",23606,1333,951,4.08,297 memories,2026-12-18T08:59:47+00:00
+online,158,137,ok,False,The Python script encountered a NameError and did not produce a result. The Bonus Check Sum cannot be determined from the given output.,"{""answer"": ""41381""}",25912,8251,6610,16.904,298 memories,2026-12-18T09:00:38+00:00
+online,159,67,ok,True,F,"{""answer"": ""F""}",22825,2229,984,5.093,299 memories,2026-12-18T09:00:59+00:00
+online,160,121,ok,True,78,"{""answer"": ""78""}",23992,1559,718,4.236,300 memories,2026-12-18T09:01:16+00:00
+online,161,400,ok,True,PROPER,"{""answer"": ""PROPER""}",2671,596,425,4.811,301 memories,2026-12-18T09:01:27+00:00
+online,162,165,ok,False,0,"{""answer"": ""298""}",33442,4026,1815,7.971,302 memories,2026-12-18T09:01:56+00:00
+online,163,125,ok,False,C,"{""answer"": ""B""}",23945,5320,4276,5.845,303 memories,2026-12-18T09:02:34+00:00
+online,164,445,ok,True,NPV,"{""answer"": ""NPV""}",2468,694,473,4.315,304 memories,2026-12-18T09:02:44+00:00
+online,165,317,ok,True,b,"{""answer"": ""B""}",39644,4011,2494,6.196,305 memories,2026-12-18T09:03:13+00:00
+online,166,219,ok,False,256805435,"{""answer"": ""H""}",35264,4364,2851,8.712,306 memories,2026-12-18T09:03:43+00:00
+online,167,360,ok,True,d,"{""answer"": ""D""}",12640,960,701,5.43,307 memories,2026-12-18T09:03:56+00:00
+online,168,187,ok,True,C,"{""answer"": ""C""}",42495,8085,7143,7.691,308 memories,2026-12-18T09:04:44+00:00
+online,169,350,ok,True,a,"{""answer"": ""A""}",1997,1612,1413,6.85,309 memories,2026-12-18T09:04:58+00:00
+online,170,453,ok,True,a,"{""answer"": ""A""}",17955,2625,1798,6.008,310 memories,2026-12-18T09:05:17+00:00
+online,171,431,ok,True,PI,"{""answer"": ""PI""}",1702,557,408,7.137,311 memories,2026-12-18T09:05:30+00:00
+online,172,234,ok,False,1175350,"{""answer"": ""1175387""}",37858,6407,4199,8.615,312 memories,2026-12-18T09:06:09+00:00
+online,173,455,ok,True,b,"{""answer"": ""B""}",24229,2308,1278,3.662,313 memories,2026-12-18T09:06:29+00:00
+online,174,278,ok,True,f,"{""answer"": ""F""}",26747,2725,1121,7.323,314 memories,2026-12-18T09:06:51+00:00
+online,175,182,ok,True,C,"{""answer"": ""C""}",20789,1615,821,6.561,315 memories,2026-12-18T09:07:07+00:00
+online,176,250,ok,False,a,"{""answer"": ""B""}",29851,10968,9409,5.68,316 memories,2026-12-18T09:08:10+00:00
+online,177,87,ok,False,Solve,"{""answer"": ""1.613""}",39822,3981,2429,9.337,317 memories,2026-12-18T09:08:39+00:00
+online,178,245,ok,True,C,"{""answer"": ""C""}",43372,3739,1336,5.087,318 memories,2026-12-18T09:09:05+00:00
+online,179,77,ok,False,Solve,"{""answer"": ""1.539""}",38394,2539,1833,4.006,319 memories,2026-12-18T09:09:25+00:00
+online,180,460,ok,False,a,"{""answer"": ""D""}",12463,6775,4905,7.283,320 memories,2026-12-18T09:10:06+00:00
+online,181,385,ok,True,a,"{""answer"": ""A""}",31770,5014,4682,6.43,321 memories,2026-12-18T09:10:38+00:00
+online,182,434,ok,True,ACCRINT,"{""answer"": ""ACCRINT""}",2155,625,462,3.565,322 memories,2026-12-18T09:10:47+00:00
+online,183,421,ok,True,EVEN,"{""answer"": ""EVEN""}",2199,771,594,4.445,323 memories,2026-12-18T09:10:57+00:00
+online,184,143,ok,False,b,"{""answer"": ""D""}",27564,8139,5671,7.79,324 memories,2026-12-18T09:11:47+00:00
+online,185,310,ok,False,b,"{""answer"": ""A""}",20378,5437,3675,9.243,325 memories,2026-12-18T09:12:23+00:00
+online,186,260,ok,True,f,"{""answer"": ""F""}",28914,1249,581,5.232,326 memories,2026-12-18T09:12:36+00:00
+online,187,297,ok,True,c,"{""answer"": ""C""}",29900,11495,8525,8.005,327 memories,2026-12-18T09:13:39+00:00
+online,188,285,ok,True,c,"{""answer"": ""C""}",38809,5294,3617,3.904,328 memories,2026-12-18T09:14:13+00:00
+online,189,299,ok,False,b,"{""answer"": ""C""}",29500,8519,6591,5.641,329 memories,2026-12-18T09:15:02+00:00
+online,190,169,ok,True,d) 68.2m,"{""answer"": ""d""}",20877,2848,2280,4.452,330 memories,2026-12-18T09:15:24+00:00
+online,191,239,ok,True,A,"{""answer"": ""A""}",40566,2308,1059,4.27,331 memories,2026-12-18T09:15:43+00:00
+online,192,82,ok,False,0,"{""answer"": ""22586 k""}",34787,1954,1021,6.679,332 memories,2026-12-18T09:16:01+00:00
+online,193,331,ok,True,a,"{""answer"": ""A""}",8302,895,516,3.738,333 memories,2026-12-18T09:16:11+00:00
+online,194,420,ok,True,COMBIN,"{""answer"": ""COMBIN""}",2215,582,379,3.134,334 memories,2026-12-18T09:16:20+00:00
+online,195,323,ok,True,c,"{""answer"": ""C""}",8306,1022,555,3.832,335 memories,2026-12-18T09:16:33+00:00
+online,196,217,ok,False,A,"{""answer"": ""E""}",33590,6368,5301,6.766,336 memories,2026-12-18T09:17:15+00:00
+online,197,353,ok,True,c,"{""answer"": ""C""}",1765,2743,2564,3.794,337 memories,2026-12-18T09:17:35+00:00
+online,198,417,ok,True,ISTEXT,"{""answer"": ""ISTEXT""}",2219,520,314,3.292,338 memories,2026-12-18T09:17:45+00:00
+online,199,44,ok,False,E,"{""answer"": ""I""}",41423,13648,8514,13.322,339 memories,2026-12-18T09:19:00+00:00
+online,200,430,ok,True,ODD,"{""answer"": ""ODD""}",2242,929,780,15.336,340 memories,2026-12-18T09:19:22+00:00
+online,201,58,ok,False,The code only processed 6 turns; actual count unknown.,"{""answer"": ""F""}",17261,5521,4263,5.315,341 memories,2026-12-18T09:19:58+00:00
+online,202,332,ok,True,c,"{""answer"": ""C""}",9327,962,381,3.049,342 memories,2026-12-18T09:20:09+00:00
+online,203,351,ok,True,b,"{""answer"": ""B""}",30209,1938,1366,3.827,343 memories,2026-12-18T09:20:26+00:00
+online,204,171,ok,True,b) 79.0m Liability,"{""answer"": ""b""}",18688,2758,1525,4.999,344 memories,2026-12-18T09:20:46+00:00
+online,205,68,ok,True,D,"{""answer"": ""D""}",22529,2426,906,4.778,345 memories,2026-12-18T09:21:04+00:00
+online,206,153,ok,True,f,"{""answer"": ""F""}",35627,4975,3716,5.242,346 memories,2026-12-18T09:21:36+00:00
+online,207,33,ok,True,a,"{""answer"": ""A""}",2460,2619,2433,9.194,347 memories,2026-12-18T09:21:56+00:00
+online,208,407,ok,True,WEEKNUM,"{""answer"": ""WEEKNUM""}",1774,574,418,3.338,348 memories,2026-12-18T09:22:05+00:00
+online,209,197,ok,True,D,"{""answer"": ""D""}",25523,3086,2442,4.49,349 memories,2026-12-18T09:22:27+00:00
+online,210,272,ok,False,c,"{""answer"": ""E""}",32880,5522,3558,8.753,350 memories,2026-12-18T09:23:01+00:00
+online,211,319,ok,True,a,"{""answer"": ""A""}",39948,2658,1419,4.113,351 memories,2026-12-18T09:23:20+00:00
+online,212,22,ok,True,c,"{""answer"": ""C""}",2201,564,388,3.532,352 memories,2026-12-18T09:23:31+00:00
+online,213,296,ok,False,c,"{""answer"": ""A""}",26272,5264,3561,7.293,353 memories,2026-12-18T09:24:02+00:00
+online,214,233,ok,False,I,"{""answer"": ""B""}",40666,5699,2666,6.437,354 memories,2026-12-18T09:24:35+00:00
+online,215,375,ok,True,b,"{""answer"": ""B""}",1951,1368,1169,3.993,355 memories,2026-12-18T09:24:48+00:00
+online,216,56,ok,True,E,"{""answer"": ""E""}",15924,2953,2216,4.929,356 memories,2026-12-18T09:25:09+00:00
+online,217,100,ok,False,Script failed,"{""answer"": ""$61,868""}",36675,8930,6200,5.672,357 memories,2026-12-18T09:26:01+00:00
+online,218,262,ok,True,d,"{""answer"": ""D""}",30429,2681,1983,6.809,358 memories,2026-12-18T09:26:23+00:00
+online,219,230,ok,False,3160451,"{""answer"": ""H""}",36783,6596,4490,5.401,359 memories,2026-12-18T09:27:00+00:00
+online,220,107,ok,True,"3, RIBAND, MINBAR, 17","{""answer"": ""{'Q': 5, '# of words': 3, 'Xth word': 'RIBAND', 'Highest Word': 'MINBAR', 'Highest Score': 17}""}",24725,2384,929,4.314,360 memories,2026-12-18T09:27:32+00:00
+online,221,256,ok,False,c,"{""answer"": ""F""}",33426,9380,7371,8.737,361 memories,2026-12-18T09:28:26+00:00
+online,222,451,ok,False,c,"{""answer"": ""A""}",21733,2744,1615,4.022,362 memories,2026-12-18T09:28:46+00:00
+online,223,213,ok,True,G,"{""answer"": ""G""}",25694,2307,1362,6.519,363 memories,2026-12-18T09:29:05+00:00
+online,224,372,ok,True,d,"{""answer"": ""D""}",2061,661,394,3.703,364 memories,2026-12-18T09:29:14+00:00
+online,225,436,ok,True,DOLLARDE,"{""answer"": ""DOLLARDE""}",2215,716,550,3.658,365 memories,2026-12-18T09:29:25+00:00
+online,226,32,ok,False,d,"{""answer"": ""C""}",2539,5820,5617,3.577,366 memories,2026-12-18T09:30:01+00:00
+online,227,232,ok,False,A,"{""answer"": ""B""}",37754,4987,2443,5.917,367 memories,2026-12-18T09:30:33+00:00
+online,228,198,ok,True,A,"{""answer"": ""A""}",27727,4805,4104,8.959,368 memories,2026-12-18T09:31:11+00:00
+online,229,393,ok,True,d,"{""answer"": ""D""}",23143,1924,1064,3.891,369 memories,2026-12-18T09:31:29+00:00
+online,230,37,ok,True,a,"{""answer"": ""A""}",1986,618,445,3.886,370 memories,2026-12-18T09:31:38+00:00
+online,231,55,ok,True,D,"{""answer"": ""D""}",16327,6166,5267,6.524,371 memories,2026-12-18T09:32:16+00:00
+online,232,61,ok,True,C,"{""answer"": ""C""}",21859,1470,477,3.65,372 memories,2026-12-18T09:32:30+00:00
+online,233,384,ok,True,a,"{""answer"": ""A""}",35468,17178,15072,10.417,373 memories,2026-12-18T09:33:57+00:00
+online,234,51,ok,False,A,"{""answer"": ""B""}",16196,6333,5368,5.995,374 memories,2026-12-18T09:34:36+00:00
+online,235,92,ok,False,Execution error; no results.,"{""answer"": ""OS 6, 1.625""}",40660,6419,2072,11.129,375 memories,2026-12-18T09:35:15+00:00
+online,236,13,ok,False,a,"{""answer"": ""C""}",2337,670,526,2.776,376 memories,2026-12-18T09:35:24+00:00
+online,237,371,ok,True,c,"{""answer"": ""C""}",17821,872,591,3.586,377 memories,2026-12-18T09:35:36+00:00
+online,238,94,ok,True,C,"{""answer"": ""C""}",29698,7025,5522,3.926,378 memories,2026-12-18T09:36:17+00:00
+online,239,449,ok,True,c,"{""answer"": ""C""}",19443,2317,1439,7.166,379 memories,2026-12-18T09:36:39+00:00
+online,240,172,ok,True,D,"{""answer"": ""D""}",20077,3270,2674,4.615,380 memories,2026-12-18T09:37:04+00:00
+online,241,255,ok,False,d,"{""answer"": ""A""}",34728,12681,10127,15.23,381 memories,2026-12-18T09:38:17+00:00
+online,242,405,ok,True,EOMONTH,"{""answer"": ""EOMONTH""}",1819,571,374,3.603,382 memories,2026-12-18T09:38:27+00:00
+online,243,1,ok,True,D,"{""answer"": ""D""}",34809,6138,4799,7.761,383 memories,2026-12-18T09:39:04+00:00
+online,244,178,ok,True,D,"{""answer"": ""D""}",20901,1416,713,5.019,384 memories,2026-12-18T09:39:19+00:00
+online,245,363,ok,True,c,"{""answer"": ""C""}",2597,906,484,3.564,385 memories,2026-12-18T09:39:29+00:00
+online,246,432,ok,True,POWER,"{""answer"": ""POWER""}",1736,625,430,3.569,386 memories,2026-12-18T09:39:39+00:00
+online,247,392,ok,True,a,"{""answer"": ""A""}",20889,3949,3119,6.917,387 memories,2026-12-18T09:40:06+00:00
+online,248,237,ok,True,D,"{""answer"": ""D""}",39485,2034,1109,4.228,388 memories,2026-12-18T09:40:22+00:00
+online,249,30,ok,True,a,"{""answer"": ""A""}",2504,528,327,3.21,389 memories,2026-12-18T09:40:31+00:00
+online,250,210,ok,True,I,"{""answer"": ""I""}",27664,2095,1304,7.5,390 memories,2026-12-18T09:40:49+00:00
+online,251,95,ok,True,I,"{""answer"": ""I""}",28801,4102,2528,7.941,391 memories,2026-12-18T09:41:17+00:00
+online,252,204,ok,True,640121,"{""answer"": ""640,121""}",28771,5957,3019,4.89,392 memories,2026-12-18T09:41:53+00:00
+online,253,402,ok,True,RIGHT,"{""answer"": ""RIGHT""}",2645,490,331,3.34,393 memories,2026-12-18T09:42:02+00:00
+online,254,425,ok,True,INT,"{""answer"": ""INT""}",2466,408,234,2.886,394 memories,2026-12-18T09:42:13+00:00
+online,255,176,ok,True,H,"{""answer"": ""H""}",18280,2285,1496,6.01,395 memories,2026-12-18T09:42:33+00:00
+online,256,202,ok,True,D,"{""answer"": ""D""}",29593,4176,1625,5.834,396 memories,2026-12-18T09:42:58+00:00
+online,257,243,ok,True,C,"{""answer"": ""C""}",39072,3625,1838,5.322,397 memories,2026-12-18T09:43:22+00:00
+online,258,159,ok,False,E,"{""answer"": ""H""}",32593,3997,2662,7.07,398 memories,2026-12-18T09:43:50+00:00
+online,259,273,ok,True,b,"{""answer"": ""B""}",24155,1572,768,6.442,399 memories,2026-12-18T09:44:08+00:00
+online,260,27,ok,True,d,"{""answer"": ""D""}",18078,980,633,4.181,400 memories,2026-12-18T09:44:21+00:00
+online,261,209,ok,True,F,"{""answer"": ""F""}",27250,2780,1960,6.984,401 memories,2026-12-18T09:44:53+00:00
+online,262,335,ok,True,b,"{""answer"": ""B""}",8503,964,502,4.963,402 memories,2026-12-18T09:45:07+00:00
+online,263,242,ok,True,B,"{""answer"": ""B""}",36953,4698,3194,8.667,403 memories,2026-12-18T13:36:15+00:00
+online,264,324,ok,True,d,"{""answer"": ""D""}",8208,651,307,2.988,404 memories,2026-12-18T13:36:25+00:00
+online,265,196,ok,True,E,"{""answer"": ""E""}",26118,941,593,3.213,405 memories,2026-12-18T13:36:38+00:00
+online,266,222,ok,False,A,"{""answer"": ""F""}",32691,6837,5836,7.109,406 memories,2026-12-18T13:37:21+00:00
+online,267,26,ok,True,b,"{""answer"": ""B""}",2660,872,591,4.061,407 memories,2026-12-18T13:37:32+00:00
+online,268,426,ok,True,LN,"{""answer"": ""LN""}",1786,888,709,4.773,408 memories,2026-12-18T13:37:42+00:00
+online,269,343,ok,False,c,"{""answer"": ""A""}",29173,6794,4701,6.436,409 memories,2026-12-18T13:38:25+00:00
+online,270,438,ok,True,FV,"{""answer"": ""FV""}",2074,675,467,4.592,410 memories,2026-12-18T13:38:35+00:00
+online,271,340,ok,True,b,"{""answer"": ""B""}",29562,10270,7600,6.551,411 memories,2026-12-18T13:39:34+00:00
+online,272,104,ok,True,8 / RARER / BARER / 14,"{""answer"": ""{'Q': 2, '# of words': 8, 'Xth word': 'RARER', 'Highest Word': 'BARER', 'Highest Score': 14}""}",21439,3259,1889,6.836,412 memories,2026-12-18T13:40:03+00:00
+online,273,203,ok,True,"2,3,4a","{""answer"": ""2,3,4a""}",38776,13972,9706,14.614,413 memories,2026-12-18T13:41:13+00:00
+online,274,157,ok,True,E,"{""answer"": ""E""}",30772,4768,3806,4.148,414 memories,2026-12-18T13:41:42+00:00
+online,275,221,ok,False,A,"{""answer"": ""C""}",29638,7302,5150,9.441,415 memories,2026-12-18T13:42:24+00:00
+online,276,114,ok,False,"249, SCARED, ZERDAS, 37","{""answer"": ""{'Q': 12, '# of words': 249, 'Xth word': 'SCARED', 'Highest Word': 'ZERDAS', 'Highest Score': 37}""}",24836,3399,1701,6.345,416 memories,2026-12-18T13:42:55+00:00
+online,277,42,ok,False,E,"{""answer"": ""C""}",37962,3995,2212,6.776,417 memories,2026-12-18T13:43:21+00:00
+online,278,227,ok,True,B,"{""answer"": ""B""}",34667,1744,1086,5.032,418 memories,2026-12-18T13:43:37+00:00
+online,279,8,ok,True,D,"{""answer"": ""D""}",31557,4792,3214,7.458,419 memories,2026-12-18T13:44:07+00:00
+online,280,269,ok,False,"66,588,000","{""answer"": ""B""}",31210,7353,5546,4.131,420 memories,2026-12-18T13:44:47+00:00
+online,281,7,ok,True,H,"{""answer"": ""H""}",34878,4660,3478,6.139,421 memories,2026-12-18T13:45:15+00:00
+online,282,65,ok,True,D,"{""answer"": ""D""}",21866,2053,667,6.192,422 memories,2026-12-18T13:45:33+00:00
+online,283,322,ok,True,a,"{""answer"": ""A""}",9428,1119,430,3.114,423 memories,2026-12-18T13:45:45+00:00
+online,284,89,ok,False,Solve,"{""answer"": ""52481 k""}",37122,5104,3661,6.242,424 memories,2026-12-18T13:46:22+00:00
+online,285,447,ok,True,b,"{""answer"": ""B""}",13472,3574,2565,3.922,425 memories,2026-12-18T13:46:46+00:00
+online,286,185,ok,True,B,"{""answer"": ""B""}",35384,2576,1289,6.294,426 memories,2026-12-18T13:47:06+00:00
+online,287,303,ok,True,b,"{""answer"": ""B""}",14314,1299,485,4.67,427 memories,2026-12-18T13:47:21+00:00
+online,288,429,ok,True,MROUND,"{""answer"": ""MROUND""}",2754,1308,1059,6.136,428 memories,2026-12-18T13:47:34+00:00
+online,289,416,ok,True,TRANSPOSE,"{""answer"": ""TRANSPOSE""}",1835,598,433,3.912,429 memories,2026-12-18T13:47:44+00:00
+online,290,309,ok,False,a,"{""answer"": ""B""}",24660,4940,2585,8.656,430 memories,2026-12-18T13:48:17+00:00
+online,291,320,ok,True,b,"{""answer"": ""B""}",7978,853,444,3.225,431 memories,2026-12-18T13:48:28+00:00
+online,292,456,ok,True,a,"{""answer"": ""A""}",18009,2313,1539,5.113,432 memories,2026-12-18T13:48:45+00:00
+online,293,141,ok,True,a,"{""answer"": ""A""}",29910,5469,2734,5.306,433 memories,2026-12-18T13:49:19+00:00
+online,294,459,ok,True,d,"{""answer"": ""D""}",27919,6927,4110,6.385,434 memories,2026-12-18T13:49:58+00:00
+online,295,127,ok,True,Naissus,"{""answer"": ""Naissus""}",23176,2210,1437,8.997,435 memories,2026-12-18T13:50:17+00:00
+online,296,354,ok,True,c,"{""answer"": ""C""}",1878,770,592,4.033,436 memories,2026-12-18T13:50:27+00:00
+online,297,380,ok,True,d,"{""answer"": ""D""}",32747,2454,1726,10.302,437 memories,2026-12-18T13:50:48+00:00
+online,298,305,ok,True,b,"{""answer"": ""B""}",21335,2620,1586,4.08,438 memories,2026-12-18T13:51:07+00:00
+online,299,45,ok,False,E,"{""answer"": ""C""}",39370,6639,4131,6.751,439 memories,2026-12-18T13:51:48+00:00
+online,300,108,ok,False,"14, INARM, ABRIM, 16","{""answer"": ""{'Q': 6, '# of words': 14, 'Xth word': 'INARM', 'Highest Word': 'ABRIM', 'Highest Score': 16}""}",25894,3473,2026,9.341,440 memories,2026-12-18T13:52:16+00:00
+online,301,161,ok,True,34,"{""answer"": ""34""}",26929,2898,1639,4.722,441 memories,2026-12-18T13:52:36+00:00
+online,302,387,ok,True,c,"{""answer"": ""C""}",23675,4398,3540,4.75,442 memories,2026-12-18T13:53:04+00:00
+online,303,386,ok,True,c,"{""answer"": ""C""}",22808,1871,1106,4.454,443 memories,2026-12-18T13:53:21+00:00
+online,304,6,ok,True,E,"{""answer"": ""E""}",33943,2334,1368,6.111,444 memories,2026-12-18T13:53:38+00:00
+online,305,35,ok,True,c,"{""answer"": ""C""}",1982,753,585,3.979,445 memories,2026-12-18T13:53:49+00:00
+online,306,34,ok,True,d,"{""answer"": ""D""}",2665,1049,754,4.187,446 memories,2026-12-18T13:54:01+00:00
+online,307,223,ok,False,3878582483,"{""answer"": ""D""}",32254,5252,4296,7.304,447 memories,2026-12-18T13:54:34+00:00
+online,308,64,ok,True,A,"{""answer"": ""A""}",21929,1793,558,3.708,448 memories,2026-12-18T13:54:50+00:00
+online,309,181,ok,False,987.91,"{""answer"": ""$983.01m""}",20054,3587,1848,5.052,449 memories,2026-12-18T13:55:13+00:00
+online,310,366,ok,True,c,"{""answer"": ""C""}",1819,991,749,4.496,450 memories,2026-12-18T13:55:24+00:00
+online,311,267,ok,True,d,"{""answer"": ""D""}",32302,2569,846,4.639,451 memories,2026-12-18T13:55:42+00:00
+online,312,158,ok,False,B,"{""answer"": ""F""}",32376,3668,2212,3.941,452 memories,2026-12-18T13:56:08+00:00
+online,313,388,ok,True,d,"{""answer"": ""D""}",22358,3760,3103,5.237,453 memories,2026-12-18T13:56:34+00:00
+online,314,266,ok,True,c,"{""answer"": ""C""}",31314,1648,1108,7.153,454 memories,2026-12-18T13:56:51+00:00
+online,315,376,ok,True,c,"{""answer"": ""C""}",2445,1351,1129,3.743,455 memories,2026-12-18T13:57:05+00:00
+online,316,294,ok,False,b,"{""answer"": ""A""}",24055,4587,2482,11.941,456 memories,2026-12-18T13:57:34+00:00
+online,317,23,ok,True,c,"{""answer"": ""C""}",2595,584,425,3.066,457 memories,2026-12-18T13:57:44+00:00
+online,318,179,ok,True,H,"{""answer"": ""H""}",18660,3199,2540,5.62,458 memories,2026-12-18T13:58:05+00:00
+online,319,167,ok,True,b,"{""answer"": ""b""}",27459,1696,1180,4.112,459 memories,2026-12-18T13:58:22+00:00
+online,320,41,ok,True,C,"{""answer"": ""C""}",35598,3616,2101,6.198,460 memories,2026-12-18T13:58:46+00:00
+online,321,311,ok,False,d,"{""answer"": ""C""}",19078,949,704,3.439,461 memories,2026-12-18T13:59:01+00:00
+online,322,444,ok,True,XIRR,"{""answer"": ""XIRR""}",2507,637,453,3.779,462 memories,2026-12-18T13:59:11+00:00
+online,323,112,ok,True,"6, DECLAIM, CLAIMED, 21","{""answer"": ""{'Q': 10, '# of words': 6, 'Xth word': 'DECLAIM', 'Highest Word': 'CLAIMED', 'Highest Score': 21}""}",24637,2070,646,5.031,463 memories,2026-12-18T13:59:32+00:00
+online,324,301,ok,True,b,"{""answer"": ""B""}",14316,1393,510,11.074,464 memories,2026-12-18T13:59:53+00:00
+online,325,151,ok,False,f,"{""answer"": ""A""}",35003,1535,788,5.152,465 memories,2026-12-18T14:00:07+00:00
+online,326,53,ok,False,C,"{""answer"": ""I""}",16013,2330,1600,4.892,466 memories,2026-12-18T14:00:28+00:00
